@@ -163,14 +163,17 @@ A referência de cada grupo foi a primeira imagem na divisão salva. Para as con
 
 | Modelo | AUROC | Recall | Especificidade |
 |---|---:|---:|---:|
+| [WinCLIP, sem referências](../outputs/winclip_0/results.json) | 55,4% | 100,0% | 0,0% |
 | [AnomalyDINO, duas referências](../outputs/anomalydino_2/results.json) | 66,9% | 96,9% | 6,7% |
 
-O AnomalyDINO obteve IC95% de 50,9% a 79,4% de AUROC no bootstrap por embalagem. Seu limiar selecionado ainda sinalizou 14 de 15 imagens aprovadas na validação.
+O WinCLIP sem referências obteve IC95% de 33,9% a 75,0% de AUROC no bootstrap por embalagem e sinalizou as 15 imagens aprovadas no limiar escolhido. O AnomalyDINO obteve IC95% de 50,9% a 79,4% e sinalizou 14 de 15 aprovadas.
 
 Para reproduzir, use o ambiente de anomalias com `anomalib==2.5.1`, `open-clip-torch==2.24.0` e `requests`.
 
 ```powershell
 python src/fewshot_eval.py --model anomalydino --shots 2 --splits data/raw/own_splits/splits.csv --images data/raw --out outputs/anomalydino_2
+python src/fewshot_eval.py --model winclip --shots 0 --splits data/raw/own_splits/splits.csv --images data/raw --out outputs/winclip_0
+python src/fewshot_eval.py --model winclip --shots 2 --splits data/raw/own_splits/splits.csv --images data/raw --out outputs/winclip_2
 ```
 
 ### Teste externo GoodsAD
@@ -191,7 +194,7 @@ Foi localizada a versão exportável de **Damaged Intact Box Dataset** (581 imag
 
 ## Validação de uso
 
-A verificação automatizada passou no Streamlit 1.67.0 com o checkpoint próprio. Ela injetou uma foto no caminho de câmera e uma no de upload, clicou em **Inspecionar**, conferiu os dois resultados esperados (**REVISAR** e **RECUSADA**) e verificou o CSV de tempos. A mediana de inferência nos dois casos foi 0,776 s durante os experimentos em execução. A captura pelo navegador em um celular e o tempo de decisão do operador ainda precisam de um ensaio presencial. [Evidência do AppTest](../outputs/propria_finetune/app_smoke.json)
+O servidor Streamlit respondeu HTTP 200 no endpoint local de disponibilidade. O teste automatizado no Streamlit 1.67.0 injetou uma foto no caminho de câmera e uma no de upload, clicou em **Inspecionar**, conferiu os resultados esperados (**REVISAR** e **RECUSADA**) e verificou o CSV de tempos. A mediana de inferência nos dois casos foi 0,776 s durante os experimentos em execução. A captura pelo navegador em um celular e o tempo de decisão do operador ainda precisam de um ensaio presencial. [Evidência do AppTest](../outputs/propria_finetune/app_smoke.json)
 
 ```powershell
 python tests/app_smoke.py --out outputs/propria_finetune/app_smoke.json
