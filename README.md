@@ -33,7 +33,8 @@ Quando o comprador recebe um produto com a embalagem defeituosa, o item danifica
 |---|---|
 | Defeitos de embalagem | Seladora com aquecimento insuficiente ou que derrete a embalagem. A Praieira concentra mais falhas no relato. |
 | Saída e perdas diárias | Cerca de 3.000–4.000 pacotes e 150–200 perdas por dia. |
-| Custo para refazer apenas a embalagem | R$ 0,34 para Praieira e R$ 0,17 para as demais. Volume mensal e custo integral da reposição a confirmar. |
+| Custo para refazer apenas a embalagem | R$ 0,34 para Praieira e R$ 0,17 para as demais. |
+| Reposições mensais e valor unitário | 240–550 reposições. R$ 5,50 para Praieira e R$ 4,00 para as demais, informados pelo grupo como custo unitário de reposição e também como preço do produto. |
 | Autorização escrita para uso e compartilhamento das imagens | Pendente de registro. |
 
 **Proposta:** inserir uma etapa de inspeção fotográfica antes do encaixotamento. No protótipo, o operador fotografa ou envia uma imagem. A classificação binária usa **APROVADA** e **RECUSADA**. Perto do limiar, a interface exibe **REVISAR** para conferência manual. A decisão final cabe ao operador.

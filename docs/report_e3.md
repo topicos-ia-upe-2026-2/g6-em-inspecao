@@ -6,7 +6,7 @@
 |---|---|
 | Inventário e links da E2 | Contagem atualizada no README. Links do relatório e dos experimentos são relativos ao branch em uso. |
 | Resultados da E2 | A tabela está no README. As 200 imagens do lote original foram confirmadas como recusadas. As 24 imagens aprovadas fornecidas depois compõem a base da E3. |
-| Danos reais, reposições, custos e produção | Relato recebido sobre defeitos, perdas diárias, volume de produção e custo da embalagem. Faltam a quantidade mensal de reposições e o custo integral por reposição. |
+| Danos reais, reposições, custos e produção | Relato recebido sobre defeitos, perdas diárias, volume de produção, custo da embalagem e volume e custo das reposições mensais. |
 | Autorização e ensaio com operador | Pendentes. O roteiro abaixo inclui cronometragem da tarefa e registro de feedback. |
 | Sessões de captura | Coluna `sessao` implementada. O lote antigo tem sessão desconhecida. As três janelas do ZIP foram inferidas dos nomes dos arquivos e contêm somente aprovadas. A próxima coleta deve intercalar as classes. |
 | Pré-processamento | Letterbox com orientação EXIF. A comparação de 224, 320 e 384 px foi executada na validação própria. |
@@ -25,11 +25,14 @@
 | Fechamento | Manual, com seladora ou araminho de pão |
 | Falhas prioritárias | Seladora que aquece insuficientemente ou derrete a embalagem |
 | Custo para refazer apenas a embalagem | R$ 0,34 para Praieira e R$ 0,17 para as demais, informados pelo grupo em 30/11/2026. |
-| Reposição completa ao cliente | Quantidade mensal e custo integral ainda a confirmar. |
+| Reposições ao cliente | 240 a 550 por mês, segundo informação do grupo em 30/11/2026. |
+| Custo unitário de reposição e preço do produto | R$ 5,50 para Praieira e R$ 4,00 para as demais. O grupo confirmou os mesmos valores para as duas medidas. |
 
-Se perdas e volumes se referirem aos mesmos pacotes e períodos, os extremos informados correspondem a **3,75% a 6,67%** do volume. Essa faixa é um cálculo a partir do relato. Faltam medições por turno e dados de reposição para estimar impacto financeiro. Para avaliar inspeção integral, dividir os segundos disponíveis para inspeção pelo volume do turno e comparar com os tempos de captura, inferência e decisão humana.
+Se perdas e volumes se referirem aos mesmos pacotes e períodos, os extremos informados correspondem a **3,75% a 6,67%** do volume. Essa faixa é um cálculo a partir do relato. Para avaliar inspeção integral, dividir os segundos disponíveis para inspeção pelo volume do turno e comparar com os tempos de captura, inferência e decisão humana.
 
-Em um cenário de uma embalagem refeita para cada uma das 150–200 perdas diárias relatadas, os extremos de mix e volume corresponderiam a **R$ 25,50–68,00 por dia em embalagens**. Esse cálculo serve para dimensionar o insumo. O custo completo requer os volumes reais por produto e valores de conteúdo, mão de obra e logística.
+Em um cenário de uma embalagem refeita para cada uma das 150–200 perdas diárias relatadas, os extremos de mix e volume corresponderiam a **R$ 25,50–68,00 por dia em embalagens**.
+
+Para as reposições mensais, os extremos de volume e de custo unitário informado correspondem a **R$ 960,00–3.025,00 por mês** (240 × R$ 4,00 e 550 × R$ 5,50). São limites de cenário. O gasto realizado depende do volume mensal e da proporção de Praieira. O custo de refazer apenas a embalagem tem uma estimativa separada.
 
 Na próxima coleta, alternar aprovadas e recusadas dentro da sessão, incluir as situações de baixa selagem e de derretimento já observadas e anotar produto, tipo de embalagem e método de fechamento. Trabalhar com amostras cuja condição foi conferida antes da avaliação.
 
@@ -194,7 +197,7 @@ A verificação automatizada passou no Streamlit 1.67.0 com o checkpoint própri
 python tests/app_smoke.py --out outputs/propria_finetune/app_smoke.json
 ```
 
-1. Confirmar com o proprietário os defeitos que motivam recusa, as reposições mensais, o custo por reposição, o volume produzido por dia e o tempo disponível para inspeção por turno. Registrar a autorização escrita e seu escopo de uso, armazenamento e compartilhamento. Guardar referência e data, com o documento em local privado.
+1. Confirmar o tempo disponível para inspeção por turno. Registrar a autorização escrita e seu escopo de uso, armazenamento e compartilhamento. Guardar referência e data, com o documento em local privado.
 2. Com pelo menos um representante do público-alvo, usar embalagens autorizadas de condição conhecida. Registrar o papel do participante, dispositivo, iluminação e se a captura foi por câmera ou upload.
 3. Para cada pacote, clicar em **Iniciar novo pacote** antes de posicioná-lo, capturar ou enviar a foto, clicar em **Inspecionar** e interpretar a decisão. O log mede do início da tarefa até a conclusão da inferência. Cronometrar também até a conclusão da decisão humana, inclusive nos casos REVISAR.
 4. Registrar resultado esperado, decisão do app, decisão do operador, tempo total, dificuldades e comentário do participante. Resumir os tempos por pacote, os casos de revisão e o feedback. Comparar a capacidade por turno com o volume informado para decidir entre inspeção integral e amostragem.
@@ -211,6 +214,6 @@ O [PR #3 da E3](https://github.com/topicos-ia-upe-2026-2/g6-em-inspecao/pull/3) 
 1. Apresentar o problema com o relato de 3.000–4.000 pacotes e 150–200 perdas diárias. Explicar por que os ângulos da mesma embalagem foram agrupados.
 2. Rodar `python -m streamlit run app.py` com o checkpoint indicado em **Reprodução com a base própria**. Usar uma foto aprovada e uma recusada, abrir **Iniciar novo pacote** em cada caso e mostrar a indicação e o log de tempos.
 3. Mostrar as quatro aprovações sinalizadas no teste próprio, a falta de diversidade no teste e a evidência de que o cenário de captura pode influenciar o modelo. Explicar que **REVISAR** encaminha o pacote ao operador.
-4. Confirmar com o professor a coleta com classes intercaladas e a meta do próximo piloto. Registrar o andamento da autorização, das reposições e do ensaio com o operador.
+4. Mostrar os valores informados para reposições. Confirmar com o professor a coleta com classes intercaladas e a meta do próximo piloto. Registrar o andamento da autorização e do ensaio com o operador.
 
 Os experimentos foram executados em Windows com Python 3.12.10, PyTorch 2.5.1 CPU e torchvision 0.20.1. A coleta com as classes intercaladas e a validação com o operador são os ajustes prioritários antes da apresentação final.
