@@ -8,13 +8,13 @@ Autores: Vitória Jamile e Eraldo Barros.
 
 ## Status do projeto
 
-Entrega atual em preparação: **E3, protótipo de inspeção integrado à MobileNetV2**. O [relatório da E3](docs/report_e3.md) reúne o andamento da revisão técnica, o protocolo de avaliação e o roteiro com o operador. A seção 12 registra a E2 e a seção 13 apresenta os resultados.
+Entrega atual: **E3, protótipo de inspeção integrado à MobileNetV2**. O [relatório da E3](docs/report_e3.md) reúne o andamento da revisão técnica, o protocolo de avaliação e o roteiro com o operador. A seção 12 registra a E2 e a seção 13 apresenta os resultados.
 
 | Entrega | Conteúdo | Data | Situação |
 |---|---|---|---|
 | E1 | Definição do projeto | 17/11/2026 | Em revisão |
 | E2 | Dados e primeira adaptação | 22/11/2026 | Em revisão |
-| E3 | Aplicação e resultados experimentais | 29/11/2026 | Pendente |
+| E3 | Aplicação e resultados experimentais | 29/11/2026 | [PR aberto](https://github.com/topicos-ia-upe-2026-2/g6-em-inspecao/pull/3). Validação com operador pendente. |
 | E4 | Apresentação e entrega final | 07/12/2026 | Pendente |
 
 ## 1. Problema e contexto
@@ -33,7 +33,7 @@ Quando o comprador recebe um produto com a embalagem defeituosa, o item danifica
 |---|---|
 | Defeitos de embalagem | Seladora com aquecimento insuficiente ou que derrete a embalagem. A Praieira concentra mais falhas no relato. |
 | Saída e perdas diárias | Cerca de 3.000–4.000 pacotes e 150–200 perdas por dia. |
-| Reposições mensais e custo unitário | A confirmar. |
+| Custo para refazer apenas a embalagem | R$ 0,34 para Praieira e R$ 0,17 para as demais. Volume mensal e custo integral da reposição a confirmar. |
 | Autorização escrita para uso e compartilhamento das imagens | Pendente de registro. |
 
 **Proposta:** inserir uma etapa de inspeção fotográfica antes do encaixotamento. No protótipo, o operador fotografa ou envia uma imagem. A classificação binária usa **APROVADA** e **RECUSADA**. Perto do limiar, a interface exibe **REVISAR** para conferência manual. A decisão final cabe ao operador.
@@ -109,8 +109,8 @@ O objetivo é saber se ajustar parte das camadas pré-treinadas traz ganho sobre
 | **Aprovada** | **24 imagens / 6 grupos**, plástico, celular de modelo desconhecido |
 | **Recusada** | **200 imagens / 15 grupos**, plástico, celular via WhatsApp |
 | Papel | **0 imagens / 0 grupos** |
-| Autorização da empresa | PREENCHER (sim/não e como foi registrada) |
-| Conjunto completo (link externo) | PREENCHER (link) |
+| Autorização da empresa | Registro escrito pendente. |
+| Conjunto completo | Disponível localmente em `data/raw/` para a equipe. |
 
 **Conferência de rótulos.** O grupo confirmou as 200 imagens do lote original como recusadas e forneceu 24 fotos íntegras em `anexos.zip`. As vistas provavelmente relacionadas ficaram no mesmo grupo, incluindo as fotos Praieira de 23/11 e 30/11 diante da incerteza sobre a identidade física. Os grupos são aproximações e algumas fontes mostram vários pacotes.
 
@@ -141,9 +141,9 @@ O objetivo é saber se ajustar parte das camadas pré-treinadas traz ganho sobre
 | `dispositivo` | Aparelho usado |
 | `responsavel` | Quem fez a captura |
 
-**Origem, acesso e autorização:** base própria, produzida pelos integrantes por meio de fotografias das embalagens utilizadas no contexto da Produtos Adrião. A coleta depende de autorização **por escrito** dos responsáveis pela empresa e deve ser realizada sem registrar rostos, endereços, etiquetas ou outras informações pessoais. O registro da autorização fica em `docs/` (PREENCHER).
+**Origem, acesso e autorização.** A base própria foi produzida pelos integrantes por meio de fotografias das embalagens usadas pela Produtos Adrião. A autorização escrita deverá indicar o escopo de uso e compartilhamento. O comprovante fica em local privado, com data e referência no relatório.
 
-**Onde ficam os dados:** o conjunto completo não entra no repositório (`data/raw/` está no `.gitignore`). Ele fica em link externo (PREENCHER), com instruções de acesso nesta seção. Em `data/` ficam apenas `fontes.csv`, `metadata.csv` e algumas imagens de exemplo autorizadas, respeitando o limite de 50 MB da CI.
+**Onde ficam os dados.** A equipe usa as imagens locais de `data/raw/`. O Git registra `data/fontes.csv` e `data/metadata.csv`. As instruções da E3 indicam os caminhos para reproduzir a avaliação após obter as imagens com a equipe.
 
 ## 6. Plano de pré-processamento e avaliação
 
@@ -316,6 +316,8 @@ Com poucas dezenas de imagens e ≈29 fontes, reportar também o IC95% (por *boo
 | PatchCore | 68,1% | 100,0% | 0,0% | 64,6% |
 
 O teste reservado tem 9 imagens de três grupos. [Métricas, IC95%, erros e limitações](docs/report_e3.md#resultados-da-base-própria)
+
+Os [experimentos complementares](docs/report_e3.md#experimentos-complementares) comparam 224, 320 e 384 px, avaliam modelos com poucas referências aprovadas e incluem o teste externo GoodsAD.
 
 ### E3 · Kaggle v2, validação cruzada agrupada
 

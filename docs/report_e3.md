@@ -6,14 +6,14 @@
 |---|---|
 | Inventário e links da E2 | Contagem atualizada no README. Links do relatório e dos experimentos são relativos ao branch em uso. |
 | Resultados da E2 | A tabela está no README. As 200 imagens do lote original foram confirmadas como recusadas. As 24 imagens aprovadas fornecidas depois compõem a base da E3. |
-| Danos reais, reposições, custos e produção | Relato recebido sobre defeitos, perdas diárias e volume de produção. Reposições mensais e custo unitário seguem pendentes. |
+| Danos reais, reposições, custos e produção | Relato recebido sobre defeitos, perdas diárias, volume de produção e custo da embalagem. Faltam a quantidade mensal de reposições e o custo integral por reposição. |
 | Autorização e ensaio com operador | Pendentes. O roteiro abaixo inclui cronometragem da tarefa e registro de feedback. |
 | Sessões de captura | Coluna `sessao` implementada. O lote antigo tem sessão desconhecida. As três janelas do ZIP foram inferidas dos nomes dos arquivos e contêm somente aprovadas. A próxima coleta deve intercalar as classes. |
-| Pré-processamento | Letterbox com orientação EXIF. A validação cruzada aceita 224, 320 e 384 px. |
+| Pré-processamento | Letterbox com orientação EXIF. A comparação de 224, 320 e 384 px foi executada na validação própria. |
 | Comparação e avaliação | Cinco dobras agrupadas por embalagem, teste reservado, baselines majoritário e de cor nas mesmas partições, limiar validado para recall ≥ 0,95, IC95% por embalagem e erros por estrato. |
 | Diagnóstico | Grad-CAM executado nos testes próprio e Kaggle. A inspeção encontrou ativações sobre a embalagem e em regiões fora dela. Falta revisar os casos com o operador. |
 | Interface | Câmera, upload, botão de inferência, APROVADA/RECUSADA/REVISAR, tempo de inferência e tempo total da tarefa. |
-| Bases externas e anomalias | Kaggle executado como ponte ao artigo. PatchCore executado sobre a base própria, com mapas no teste. GoodsAD e Roboflow foram documentados. WinCLIP e AnomalyDINO ainda precisam de execuções próprias. |
+| Bases externas e anomalias | Kaggle executado como ponte ao artigo. PatchCore executado sobre a base própria, com mapas no teste. Ver também os experimentos complementares abaixo. |
 
 ## Produção e perdas relatadas em 30/11/2026
 
@@ -24,9 +24,12 @@
 | Variedade | Três tipos físicos de embalagem. Algumas outras versões mudam apenas a arte. Os tipos ainda precisam ser identificados no inventário. |
 | Fechamento | Manual, com seladora ou araminho de pão |
 | Falhas prioritárias | Seladora que aquece insuficientemente ou derrete a embalagem |
-| Reposições e custos | Quantidade mensal e custo por reposição ainda não informados |
+| Custo para refazer apenas a embalagem | R$ 0,34 para Praieira e R$ 0,17 para as demais, informados pelo grupo em 30/11/2026. |
+| Reposição completa ao cliente | Quantidade mensal e custo integral ainda a confirmar. |
 
 Se perdas e volumes se referirem aos mesmos pacotes e períodos, os extremos informados correspondem a **3,75% a 6,67%** do volume. Essa faixa é um cálculo a partir do relato. Faltam medições por turno e dados de reposição para estimar impacto financeiro. Para avaliar inspeção integral, dividir os segundos disponíveis para inspeção pelo volume do turno e comparar com os tempos de captura, inferência e decisão humana.
+
+Em um cenário de uma embalagem refeita para cada uma das 150–200 perdas diárias relatadas, os extremos de mix e volume corresponderiam a **R$ 25,50–68,00 por dia em embalagens**. Esse cálculo serve para dimensionar o insumo. O custo completo requer os volumes reais por produto e valores de conteúdo, mão de obra e logística.
 
 Na próxima coleta, alternar aprovadas e recusadas dentro da sessão, incluir as situações de baixa selagem e de derretimento já observadas e anotar produto, tipo de embalagem e método de fechamento. Trabalhar com amostras cuja condição foi conferida antes da avaliação.
 
@@ -137,7 +140,59 @@ As métricas por dobra, IC95%, predições e erros por estrato estão em [transf
 
 Foram gerados 12 mapas Grad-CAM. A inspeção de exemplos laterais mostrou ativação forte na esteira e em regiões fora da caixa, inclusive no acerto `0163723873967_side.png` e no falso negativo `0387573503409_side.png`. Os mapas sugerem que o fundo e o posicionamento influenciam o escore. Essa evidência converge com o AUROC de 62,1% do histograma RGB na validação. O passo seguinte é controlar o enquadramento e intercalar as classes durante a captura.
 
+## Experimentos complementares
+
+### Resolução de entrada na base própria
+
+As cinco dobras, a semente, o *letterbox* e o orçamento de uma época foram mantidos. O teste próprio de nove imagens permaneceu reservado para o checkpoint original de 224 px. As linhas abaixo usam o limiar de recall de pelo menos 95% em cada configuração.
+
+| Fine-tuning | AUROC | Recall | Especificidade |
+|---|---:|---:|---:|
+| [224 px](../outputs/propria_finetune/results.json) | 45,8% | 96,9% | 6,7% |
+| [320 px](../outputs/propria_finetune_320/results.json) | 48,5% | 100,0% | 0,0% |
+| [384 px](../outputs/propria_finetune_384/results.json) | 48,3% | 100,0% | 0,0% |
+
+O aumento de resolução teve pouco efeito sobre a ordenação e não recuperou a especificidade no ponto de operação. Os pesos de 224 px foram mantidos na demonstração.
+
+### Modelos com referências normais
+
+A referência de cada grupo foi a primeira imagem na divisão salva. Para as configurações com duas referências, foram sorteados dois grupos aprovados de treino por dobra, com semente fixa. A avaliação usa as 47 imagens fora da dobra e exclui as nove imagens do teste reservado.
+
+| Modelo | AUROC | Recall | Especificidade |
+|---|---:|---:|---:|
+| [AnomalyDINO, duas referências](../outputs/anomalydino_2/results.json) | 66,9% | 96,9% | 6,7% |
+
+O AnomalyDINO obteve IC95% de 50,9% a 79,4% de AUROC no bootstrap por embalagem. Seu limiar selecionado ainda sinalizou 14 de 15 imagens aprovadas na validação.
+
+Para reproduzir, use o ambiente de anomalias com `anomalib==2.5.1`, `open-clip-torch==2.24.0` e `requests`.
+
+```powershell
+python src/fewshot_eval.py --model anomalydino --shots 2 --splits data/raw/own_splits/splits.csv --images data/raw --out outputs/anomalydino_2
+```
+
+### Teste externo GoodsAD
+
+O checkpoint próprio de 224 px foi aplicado a **57 imagens** do teste `food_package` de uma revisão do espelho acadêmico MMAD. A amostra foi selecionada com semente 42, no máximo 20 produtos por subclasse e uma vista por produto dentro de cada subclasse. Foram 20 normais, 17 `broken` e 20 `surface_anomaly`. O prefixo no nome foi usado para agrupar as imagens por produto no bootstrap. O manifesto congela os arquivos e a revisão. [GoodsAD original](https://github.com/jianzhang96/GoodsAD) · [Espelho MMAD](https://huggingface.co/datasets/jiang-cc/MMAD/tree/d2878c8967330e8832e2d0164223595428119ee4/GoodsAD/food_package) · [Manifesto](../outputs/goodsad_food_package/manifest.json)
+
+O AUROC foi **50,1%** (IC95% por produto de 35,8% a 64,7%). Com o limiar interno congelado, o modelo sinalizou as 37 imagens defeituosas e as 20 normais. O resultado de recall de 100% e especificidade de 0% reforça a ausência de discriminação útil nesse ponto de operação. O resultado se refere à amostra e ao checkpoint supervisionado da E3. O AUROC de 74,2% do artigo usa PatchCore e o protocolo original completo. [Resultados e contagens](../outputs/goodsad_food_package/results.json)
+
+Para reproduzir, obtenha `GoodsAD/food_package/test/<arquivo>` na revisão indicada no manifesto. Mantenha o caminho dentro de `test` relativo ao diretório de imagens.
+
+```powershell
+python src/goodsad_eval.py --images data/raw/goodsad_e3 --manifest outputs/goodsad_food_package/manifest.json --out outputs/goodsad_food_package
+```
+
+### Alternativa Roboflow
+
+Foi localizada a versão exportável de **Damaged Intact Box Dataset** (581 imagens, CC BY 4.0). As classes binárias são apropriadas a um piloto separado em papelão. A API de exportação solicitou uma chave e a base não foi baixada. [Versão 1](https://universe.roboflow.com/damages-intact-box-dataset/damaged-intact-box-dataset/dataset/1)
+
 ## Validação de uso
+
+A verificação automatizada passou no Streamlit 1.67.0 com o checkpoint próprio. Ela injetou uma foto no caminho de câmera e uma no de upload, clicou em **Inspecionar**, conferiu os dois resultados esperados (**REVISAR** e **RECUSADA**) e verificou o CSV de tempos. A mediana de inferência nos dois casos foi 0,776 s durante os experimentos em execução. A captura pelo navegador em um celular e o tempo de decisão do operador ainda precisam de um ensaio presencial. [Evidência do AppTest](../outputs/propria_finetune/app_smoke.json)
+
+```powershell
+python tests/app_smoke.py --out outputs/propria_finetune/app_smoke.json
+```
 
 1. Confirmar com o proprietário os defeitos que motivam recusa, as reposições mensais, o custo por reposição, o volume produzido por dia e o tempo disponível para inspeção por turno. Registrar a autorização escrita e seu escopo de uso, armazenamento e compartilhamento. Guardar referência e data, com o documento em local privado.
 2. Com pelo menos um representante do público-alvo, usar embalagens autorizadas de condição conhecida. Registrar o papel do participante, dispositivo, iluminação e se a captura foi por câmera ou upload.
@@ -149,6 +204,13 @@ Foram gerados 12 mapas Grad-CAM. A inspeção de exemplos laterais mostrou ativa
 
 ## Versionamento e alinhamento
 
-O PR da E3 deve incluir o código, o inventário, as instruções e as evidências experimentais. O alinhamento com o professor inclui uma execução ponta a ponta e a situação da validação de uso. Os dados próprios completos e os pesos ficam fora do Git.
+O [PR #3 da E3](https://github.com/topicos-ia-upe-2026-2/g6-em-inspecao/pull/3) reúne o código, o inventário, as instruções e as evidências experimentais. Os dados próprios completos e os pesos ficam fora do Git.
 
-Os experimentos foram executados em Windows com Python 3.12.10, PyTorch 2.5.1 CPU e torchvision 0.20.1. A alternativa de resolução maior, a coleta com as classes intercaladas e a validação com o operador são os ajustes prioritários antes da apresentação final.
+### Roteiro para o alinhamento
+
+1. Apresentar o problema com o relato de 3.000–4.000 pacotes e 150–200 perdas diárias. Explicar por que os ângulos da mesma embalagem foram agrupados.
+2. Rodar `python -m streamlit run app.py` com o checkpoint indicado em **Reprodução com a base própria**. Usar uma foto aprovada e uma recusada, abrir **Iniciar novo pacote** em cada caso e mostrar a indicação e o log de tempos.
+3. Mostrar as quatro aprovações sinalizadas no teste próprio, a falta de diversidade no teste e a evidência de que o cenário de captura pode influenciar o modelo. Explicar que **REVISAR** encaminha o pacote ao operador.
+4. Confirmar com o professor a coleta com classes intercaladas e a meta do próximo piloto. Registrar o andamento da autorização, das reposições e do ensaio com o operador.
+
+Os experimentos foram executados em Windows com Python 3.12.10, PyTorch 2.5.1 CPU e torchvision 0.20.1. A coleta com as classes intercaladas e a validação com o operador são os ajustes prioritários antes da apresentação final.

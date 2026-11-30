@@ -34,7 +34,7 @@ def prever(m, cfg, img):
 
 def decidir(p, limiar, margem):
     if abs(p - limiar) <= margem: return "REVISAR"
-    return "RECUSADA" if p > limiar else "APROVADA"
+    return "RECUSADA" if p >= limiar else "APROVADA"
 
 def registrar(linha):
     with log_lock():
@@ -58,15 +58,15 @@ versao = (CKPT.stat().st_mtime_ns, CFG.stat().st_mtime_ns)
 modelo, cfg = carregar(versao)
 limiar, margem = cfg["limiar"], cfg.get("margem_revisar", 0.10)
 if cfg.get("base") and cfg["base"] != "propria":
-    st.info(f"Demonstra??o experimental com a base {cfg['base']}.")
+    st.info(f"Demonstração experimental com a base {cfg['base']}.")
 if st.button("Iniciar novo pacote"):
     st.session_state["inicio"] = time.perf_counter()
     st.session_state["pacote"] = st.session_state.get("pacote", 0) + 1
     st.session_state.pop("resultado", None)
 
 pacote = st.session_state.get("pacote", 0)
-modo = st.radio("Entrada", ["C?mera", "Arquivo"], horizontal=True, key=f"entrada_{pacote}")
-if modo == "C?mera":
+modo = st.radio("Entrada", ["Câmera", "Arquivo"], horizontal=True, key=f"entrada_{pacote}")
+if modo == "Câmera":
     arquivo = st.camera_input("Fotografe a embalagem", key=f"camera_{pacote}")
 else:
     arquivo = st.file_uploader("Envie uma fotografia", type=["jpg", "jpeg", "png"], key=f"arquivo_{pacote}")
@@ -76,7 +76,7 @@ if arquivo is not None:
         with Image.open(arquivo) as foto:
             img = ImageOps.exif_transpose(foto).convert("RGB")
     except (UnidentifiedImageError, OSError, Image.DecompressionBombError):
-        st.error("A imagem n?o p?de ser lida. Tente outra foto.")
+        st.error("A imagem não pôde ser lida. Tente outra foto.")
         st.stop()
     chave = (arquivo.file_id, versao)
     st.image(img, use_container_width=True)
