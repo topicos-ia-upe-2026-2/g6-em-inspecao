@@ -112,7 +112,7 @@ def main():
     fig.tight_layout(); fig.savefig(out / "curvas.png", dpi=120); plt.close(fig)
 
     # Predições de validação do MELHOR checkpoint
-    model.load_state_dict(torch.load(out / "best.pt", map_location=device))
+    model.load_state_dict(torch.load(out / "best.pt", map_location=device, weights_only=True))
     _, yt, yp, names = run_eval(model, va_loader, device)
     pd.DataFrame({"arquivo": names, "y_true": yt, "prob_recusada": yp}).to_csv(out / "val_predictions.csv", index=False)
     best_metrics = compute_metrics(yt, yp)

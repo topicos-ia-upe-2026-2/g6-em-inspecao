@@ -1,0 +1,41 @@
+{
+  "mobilenet": {
+    "auc": 1.0,
+    "n": 9,
+    "tp": 5,
+    "tn": 0,
+    "fp": 4,
+    "fn": 0,
+    "acuracia": 0.5555555555555556,
+    "precisao": 0.5555555555555556,
+    "recall": 1.0,
+    "especificidade": 0.0,
+    "f1": 0.7142857142857143
+  },
+  "prob_hist": {
+    "auc": 0.95,
+    "n": 9,
+    "tp": 5,
+    "tn": 0,
+    "fp": 4,
+    "fn": 0,
+    "acuracia": 0.5555555555555556,
+    "precisao": 0.5555555555555556,
+    "recall": 1.0,
+    "especificidade": 0.0,
+    "f1": 0.7142857142857143
+  },
+  "prob_majoritaria": {
+    "auc": 0.5,
+    "n": 9,
+    "tp": 5,
+    "tn": 0,
+    "fp": 4,
+    "fn": 0,
+    "acuracia": 0.5555555555555556,
+    "precisao": 0.5555555555555556,
+    "recall": 1.0,
+    "especificidade": 0.0,
+    "f1": 0.7142857142857143
+  }
+}

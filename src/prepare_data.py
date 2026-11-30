@@ -14,6 +14,7 @@ import argparse
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 from PIL import Image, UnidentifiedImageError
 from sklearn.model_selection import StratifiedGroupKFold
@@ -23,7 +24,7 @@ REQUIRED = ["arquivo", "id_embalagem", "tipo_embalagem", "classe",
 ALLOWED = {
     "classe": {"aprovada", "recusada"},
     "tipo_embalagem": {"plastico", "papel"},
-    "origem_dano": {"controlado", "pre-existente", ""},  # vazio permitido para aprovadas
+    "origem_dano": {"controlado", "pre-existente", "sintetico", ""},  # vazio permitido para aprovadas
 }
 
 
@@ -86,6 +87,15 @@ def load_and_validate(metadata_path: Path, images_dir: Path):
     df["largura"] = df["arquivo"].map(lambda n: sizes.get(n, (None, None))[0])
     df["altura"] = df["arquivo"].map(lambda n: sizes.get(n, (None, None))[1])
 
+    if "sessao" in df:
+        sessions = df[df["sessao"] != ""].groupby("sessao")["classe"].nunique()
+        if (sessions == 1).any():
+            warnings.append(f"{(sessions == 1).sum()} sessao(oes) com uma unica classe")
+        if df["sessao"].eq("").any():
+            warnings.append(f"{df['sessao'].eq('').sum()} imagem(ns) com sessao desconhecida")
+    else:
+        warnings.append("Sessao de captura ausente no metadata")
+
     # Equilíbrio (apenas aviso)
     share = (df["classe"] == "recusada").mean()
     if not 0.4 <= share <= 0.6:
@@ -97,6 +107,17 @@ def load_and_validate(metadata_path: Path, images_dir: Path):
             if tot and not 0.35 <= ct.loc["recusada", tipo] / tot <= 0.65:
                 warnings.append(f"tipo '{tipo}' desbalanceado entre classes (risco de o modelo aprender o material)")
     return df, errors, warnings
+
+
+def limit_per_group(df: pd.DataFrame, n: int) -> pd.DataFrame:
+    """Mantém no máximo n imagens por id_embalagem, igualmente espaçadas."""
+    parts = []
+    for _, g in df.sort_values("arquivo").groupby("id_embalagem", sort=True):
+        if len(g) > n:
+            idx = np.linspace(0, len(g) - 1, n).round().astype(int)
+            g = g.iloc[sorted(set(idx))]
+        parts.append(g)
+    return pd.concat(parts).reset_index(drop=True)
 
 
 def make_splits(df: pd.DataFrame, seed: int) -> pd.DataFrame:
@@ -159,6 +180,7 @@ def main():
     ap.add_argument("--images", default="data/raw")
     ap.add_argument("--out", default="data")
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--max-per-group", type=int, default=None)
     a = ap.parse_args()
 
     df, errors, warnings = load_and_validate(Path(a.metadata), Path(a.images))
@@ -170,11 +192,14 @@ def main():
             print(" -", e)
         sys.exit(1)
 
+    if df["classe"].nunique() != 2:
+        raise SystemExit("A divisao supervisionada exige as duas classes.")
+    if a.max_per_group:
+        df = limit_per_group(df, a.max_per_group)
     df = make_splits(df, a.seed)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    cols = ["arquivo", "id_embalagem", "tipo_embalagem", "classe", "split", "largura", "altura"]
-    df[cols].to_csv(out / "splits.csv", index=False)
+    df.to_csv(out / "splits.csv", index=False)
     n_leaks = write_report(df, warnings, out / "split_report.md", a.seed)
     print((out / "split_report.md").read_text(encoding="utf-8"))
     if n_leaks:

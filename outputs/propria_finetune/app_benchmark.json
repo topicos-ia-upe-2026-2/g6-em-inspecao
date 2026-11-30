@@ -1,0 +1,10 @@
+{
+  "imagens": 9,
+  "mediana_preprocessamento_inferencia_s": 0.2342320999596268,
+  "minimo_s": 0.16412949992809445,
+  "maximo_s": 0.5910694000776857,
+  "saidas": {
+    "REVISAR": 2,
+    "RECUSADA": 7
+  }
+}

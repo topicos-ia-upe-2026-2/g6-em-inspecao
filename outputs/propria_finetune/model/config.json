@@ -1,0 +1,9 @@
+{
+  "limiar": 0.3834313750267029,
+  "tamanho": 224,
+  "margem_revisar": 0.1,
+  "modo": "finetune",
+  "epocas": 1,
+  "seed": 42,
+  "base": "propria"
+}

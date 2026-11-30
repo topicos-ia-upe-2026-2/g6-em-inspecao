@@ -2,6 +2,8 @@
 
 Grupo G6 · Vitória Jamile e Eraldo Barros · Entrega: 22/11/2026 (alinhamento: 23/11/2026)
 
+Este documento preserva o estado da E2 na data da entrega. A conferência dos rótulos, as fotos íntegras incorporadas posteriormente e as métricas medidas constam no [relatório da E3](report_e3.md) e no [README](../README.md#13-resultados-na-validação).
+
 **Situação geral:** o pipeline de dados, baseline e treino está implementado em `src/`, mas a rotulagem das imagens não foi concluída. Por isso a divisão final, o baseline medido e o treino **não foram executados** nesta entrega. Nenhum resultado de modelo é apresentado.
 
 ## 1. Dados

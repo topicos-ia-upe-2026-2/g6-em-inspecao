@@ -1,0 +1,3 @@
+dispositivo,imagens,embalagens,fn,fp,recall,especificidade
+celular (WhatsApp),32,13,1,0,0.96875,
+celular (modelo desconhecido),15,5,0,14,,0.06666666666666667

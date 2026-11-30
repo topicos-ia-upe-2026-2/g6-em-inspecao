@@ -1,0 +1,10 @@
+arquivo,id_embalagem,tipo_embalagem,classe,tipo_dano,origem_dano,dispositivo,responsavel,sessao,id_fonte,largura,altura,split,y,prob
+integras/PHOTO-2026-11-30-15-16-00.jpg,A05,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F40,900,1600,test,0,3.715038537979126
+integras/PHOTO-2026-11-30-15-16-11.jpg,A05,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F41,900,1600,test,0,3.7566475868225098
+integras/PHOTO-2026-11-30-15-16-25.jpg,A05,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F42,1600,900,test,0,3.9643168449401855
+integras/PHOTO-2026-11-30-15-16-38.jpg,A05,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F43,1600,900,test,0,4.242693901062012
+bolacha_adriao_015.jpg,F15,plastico,recusada,,,celular (WhatsApp),Vitoria Jamile,,F15,899,1599,test,1,3.7058727741241455
+bolacha_adriao_016.jpg,R16,plastico,recusada,,,celular (WhatsApp),Vitoria Jamile,,F16,720,1280,test,1,3.7413532733917236
+bolacha_adriao_157.jpg,R16,plastico,recusada,,,celular (WhatsApp),Vitoria Jamile,,V6,576,1024,test,1,3.7121832370758057
+bolacha_adriao_164.jpg,R16,plastico,recusada,,,celular (WhatsApp),Vitoria Jamile,,V6,576,1024,test,1,3.745579242706299
+bolacha_adriao_170.jpg,R16,plastico,recusada,,,celular (WhatsApp),Vitoria Jamile,,V6,576,1024,test,1,3.6902737617492676

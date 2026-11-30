@@ -1,5 +1,7 @@
 # Experimentos
 
+Os resultados medidos após a E2 estão no [relatório E3](report_e3.md#resultados-da-base-própria), com evidências da base própria e do piloto Kaggle.
+
 Preencher **somente com valores medidos**, copiados dos arquivos indicados. Não registrar estimativas.
 
 ## Execuções
