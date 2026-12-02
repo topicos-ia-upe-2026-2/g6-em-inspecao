@@ -1,0 +1,58 @@
+{
+  "revision": "d2878c8967330e8832e2d0164223595428119ee4",
+  "limiar_fixo": 0.3834313750267029,
+  "auc": 0.5013513513513514,
+  "ic95_auc_por_produto": [
+    0.3580092025930459,
+    0.6467391304347826,
+    2000
+  ],
+  "n": 57,
+  "tp": 37,
+  "tn": 0,
+  "fp": 20,
+  "fn": 0,
+  "acuracia": 0.6491228070175439,
+  "precisao": 0.6491228070175439,
+  "recall": 1.0,
+  "especificidade": 0.0,
+  "f1": 0.7872340425531915,
+  "por_categoria": {
+    "broken": {
+      "n": 17,
+      "tp": 17,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "acuracia": 1.0,
+      "precisao": 1.0,
+      "recall": 1.0,
+      "especificidade": null,
+      "f1": 1.0
+    },
+    "good": {
+      "n": 20,
+      "tp": 0,
+      "tn": 0,
+      "fp": 20,
+      "fn": 0,
+      "acuracia": 0.0,
+      "precisao": 0.0,
+      "recall": null,
+      "especificidade": 0.0,
+      "f1": null
+    },
+    "surface_anomaly": {
+      "n": 20,
+      "tp": 20,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "acuracia": 1.0,
+      "precisao": 1.0,
+      "recall": 1.0,
+      "especificidade": null,
+      "f1": 1.0
+    }
+  }
+}

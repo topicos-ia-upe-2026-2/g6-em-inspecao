@@ -37,7 +37,7 @@ def main():
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model = build_model(a.mode, pretrained=False).to(device)
-    model.load_state_dict(torch.load(a.checkpoint, map_location=device))
+    model.load_state_dict(torch.load(a.checkpoint, map_location=device, weights_only=True))
 
     def probs(split):
         ds = PackagingDataset(a.splits, a.images, split)

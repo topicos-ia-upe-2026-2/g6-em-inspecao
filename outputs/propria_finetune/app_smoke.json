@@ -1,0 +1,12 @@
+{
+  "metodo": "Streamlit AppTest com fotos injetadas",
+  "entradas": [
+    "Câmera",
+    "Arquivo"
+  ],
+  "saidas": [
+    "REVISAR",
+    "RECUSADA"
+  ],
+  "mediana_inferencia_s": 0.7759999999999999
+}

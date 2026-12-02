@@ -11,7 +11,7 @@ import sys
 import pandas as pd  # type: ignore[reportMissingModuleSource]
 
 FONTES_COLS = ["id_embalagem", "origem", "n_imagens", "tipo_embalagem", "classe", "tipo_dano", "origem_dano",
-               "responsavel", "observacao"]
+               "responsavel", "sessao", "observacao"]
 
 
 def add_source_ids(orig: pd.DataFrame) -> pd.DataFrame:
@@ -42,13 +42,20 @@ def main():
         g["_k"] = g["id_embalagem"].str[0].map({"F": 0, "V": 1})
         g = g.sort_values(["_k", "id_embalagem"]).drop(columns="_k")
         g["tipo_embalagem"] = "plastico"   # confira: troque para 'papel' quando for o caso
-        for c in ["classe", "tipo_dano", "origem_dano", "responsavel", "observacao"]:
+        for c in ["classe", "tipo_dano", "origem_dano", "responsavel", "sessao", "observacao"]:
             g[c] = ""
         g[FONTES_COLS].to_csv(a.fontes, index=False, encoding="utf-8-sig")
         print(f"{len(g)} fontes gravadas em {a.fontes}. Preencha ao menos 'classe' (aprovada|recusada).")
         return
 
     f = pd.read_csv(a.fontes, encoding="utf-8-sig", dtype=str, keep_default_na=False)
+    if "sessao" not in f:
+        f["sessao"] = ""
+    missing = sorted(set(FONTES_COLS) - set(f.columns))
+    if missing:
+        ap.error("Planilha de fontes sem colunas exigidas: " + ", ".join(missing))
+    if f["id_embalagem"].duplicated().any() or set(f["id_embalagem"]) != set(orig["id_embalagem"]):
+        ap.error("A planilha deve conter exatamente uma linha por fonte original.")
     f["classe"] = f["classe"].str.strip().str.lower()
     pend = f[~f["classe"].isin(["aprovada", "recusada"])]
     if len(pend):
@@ -62,10 +69,17 @@ def main():
     if len(sem_origem):
         print("AVISO: recusadas sem origem_dano (controlado|pre-existente|sintetico):", ", ".join(sem_origem["id_embalagem"]))
 
-    m = orig.merge(f[["id_embalagem", "tipo_embalagem", "classe", "tipo_dano", "origem_dano", "responsavel"]],
-                   on="id_embalagem", how="left")
-    m["dispositivo"] = "celular (WhatsApp)"
-    cols = ["arquivo", "id_embalagem", "tipo_embalagem", "classe", "tipo_dano", "origem_dano", "dispositivo", "responsavel"]
+    if "grupo_embalagem" not in f:
+        f["grupo_embalagem"] = f["id_embalagem"]
+    if "dispositivo" not in f:
+        f["dispositivo"] = "celular (WhatsApp)"
+    fields = ["id_embalagem", "grupo_embalagem", "tipo_embalagem", "classe", "tipo_dano",
+              "origem_dano", "responsavel", "sessao", "dispositivo"]
+    m = orig.merge(f[fields], on="id_embalagem", how="left", validate="many_to_one")
+    m["id_fonte"] = m["id_embalagem"]
+    m["id_embalagem"] = m["grupo_embalagem"].replace("", pd.NA).fillna(m["id_fonte"])
+    cols = ["arquivo", "id_embalagem", "id_fonte", "tipo_embalagem", "classe", "tipo_dano",
+            "origem_dano", "dispositivo", "responsavel", "sessao"]
     m[cols].to_csv(a.out, index=False, encoding="utf-8-sig")
     print(f"{len(m)} linhas em {a.out}")
     print(m.groupby(["classe"]).agg(imagens=("arquivo", "count"), fontes=("id_embalagem", "nunique")))

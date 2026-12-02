@@ -9,4 +9,4 @@ pillow>=10.2
 # Opcional: converter fotos HEIC de iPhone
 # pillow-heif>=0.16
 # Interface (E3)
-# streamlit>=1.35
+streamlit>=1.35,<2

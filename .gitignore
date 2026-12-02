@@ -226,3 +226,7 @@ __marimo__/
 data/raw/
 outputs/**/*.pt
 outputs/**/*.safetensors
+
+models/
+outputs/app_log.csv
+outputs/**/heatmap_*.png
