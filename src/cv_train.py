@@ -1,6 +1,14 @@
 ﻿"""Validação cruzada agrupada (StratifiedGroupKFold, 5 dobras por id_embalagem).
 Resultado principal da E3. Gera predições fora-da-dobra, limiar por recall >= 0,95,
-IC95% por bootstrap de embalagens e erros por estrato."""
+IC95% por bootstrap de embalagens e erros por estrato.
+
+Exemplo com a base de 05/12/2026, após gerar a divisão com prepare_data.py:
+    python src/cv_train.py --splits data/raw/own_splits_2026-12-05/splits.csv --mode finetune --size 224 --epochs 10 --patience 3 --final --out outputs/propria_finetune_2026-12-05
+
+results.json reúne as métricas fora da dobra e o limiar escolhido.
+test_results.json e test_preds.csv registram o teste reservado com esse limiar.
+Veja docs/experiments.md para os comandos completos e os resultados medidos.
+"""
 import argparse, copy, json, random, time
 from pathlib import Path
 import numpy as np, pandas as pd, torch, torch.nn as nn
@@ -88,7 +96,12 @@ def fit(mode, tr_df, va_df, a, dev, epochs_fixed=None, features=None):
     m = build_model(mode).to(dev, memory_format=torch.channels_last)
     lr = a.lr_transfer if mode == "transfer" else a.lr_finetune
     opt = torch.optim.Adam([p for p in m.parameters() if p.requires_grad], lr=lr)
-    ce = nn.CrossEntropyLoss()
+    peso = None
+    if a.class_weights:  # pesos inversos à frequência das classes no treino (D4)
+        n_rec = int((tr_df["classe"] == "recusada").sum()); n_apr = len(tr_df) - n_rec
+        peso = torch.tensor([len(tr_df) / (2 * max(n_apr, 1)), len(tr_df) / (2 * max(n_rec, 1))],
+                            dtype=torch.float32, device=dev)
+    ce = nn.CrossEntropyLoss(weight=peso)
     tl = DataLoader(dataset(tr_df, a, True, features), batch_size=a.batch, shuffle=True)
     vl = DataLoader(dataset(va_df, a, False, features), batch_size=a.batch) if va_df is not None else None
     best, best_state, best_ep, wait = float("inf"), None, 0, 0
@@ -137,6 +150,8 @@ def main():
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--out", required=True)
     ap.add_argument("--final", action="store_true")
+    ap.add_argument("--class-weights", action="store_true",
+                    help="CrossEntropy com pesos inversos à frequência de cada classe no treino")
     ap.add_argument("--cache-frozen", action="store_true",
                     help="Reutiliza as ativações dos blocos congelados e desativa augmentation")
     a = ap.parse_args()
@@ -164,10 +179,18 @@ def main():
     g_por_classe = df.groupby("y")["id_embalagem"].nunique()
     if len(g_por_classe) < 2 or g_por_classe.min() < a.folds:
         raise SystemExit(f"Poucas embalagens por classe para {a.folds} dobras:\n{g_por_classe}")
-    sg = StratifiedGroupKFold(a.folds, shuffle=True, random_state=a.seed)
-    folds = list(sg.split(df, df["y"], df["id_embalagem"]))
-    if any(df.iloc[i]["y"].nunique() != 2 for pair in folds for i in pair):
-        raise SystemExit("H? dobra sem uma das classes. Revise a coleta e a divis?o.")
+    # Com poucas embalagens aprovadas, a divisão de uma semente pode deixar uma dobra sem uma classe
+    # (e o resultado muda entre versões do scikit-learn). Testa sementes a partir de --seed, em ordem,
+    # e registra a usada em results.json, para a divisão ser reproduzível.
+    for semente_dobras in range(a.seed, a.seed + 100):
+        sg = StratifiedGroupKFold(a.folds, shuffle=True, random_state=semente_dobras)
+        folds = list(sg.split(df, df["y"], df["id_embalagem"]))
+        if all(df.iloc[i]["y"].nunique() == 2 for pair in folds for i in pair):
+            break
+    else:
+        raise SystemExit("Há dobra sem uma das classes em 100 sementes. Revise a coleta e a divisão.")
+    if semente_dobras != a.seed:
+        print(f"Semente {a.seed} deixava dobra sem uma classe; usando {semente_dobras} nas dobras.", flush=True)
     preds, best_eps, fold_info = [], [], []
     t0 = time.time()
     features = cache_features(df, a, dev) if a.cache_frozen else None
@@ -191,9 +214,9 @@ def main():
         print(f"dobra {f}/{a.folds}: época {ep}, AUC {fold_info[-1]['auc']:.3f}")
     oof = pd.concat(preds, ignore_index=True); oof.to_csv(out / "preds.csv", index=False)
     thr, rec, esp = threshold_for_recall(oof["y"], oof["prob"], a.min_recall)
-    res = {"base": a.base, "modo": a.mode, "tamanho": a.size, "seed": a.seed, "dobras": a.folds,
+    res = {"base": a.base, "modo": a.mode, "tamanho": a.size, "seed": a.seed, "semente_dobras": semente_dobras, "dobras": a.folds,
            "imagens": len(oof), "embalagens": int(oof["id_embalagem"].nunique()),
-           "epocas_max": a.epochs, "batch": a.batch, "augmentation": not a.cache_frozen,
+           "epocas_max": a.epochs, "batch": a.batch, "augmentation": not a.cache_frozen, "pesos_de_classe": a.class_weights,
            "auc": auc(oof["y"], oof["prob"]), "limiar": thr, "recall_no_limiar": rec,
            "especificidade_no_limiar": esp, "metricas_no_limiar": metrics_at(oof["y"], oof["prob"], thr),
            "metricas_limiar_0.5": metrics_at(oof["y"], oof["prob"], 0.5),

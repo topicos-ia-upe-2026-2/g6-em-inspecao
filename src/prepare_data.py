@@ -22,7 +22,7 @@ from sklearn.model_selection import StratifiedGroupKFold
 REQUIRED = ["arquivo", "id_embalagem", "tipo_embalagem", "classe",
             "tipo_dano", "origem_dano", "dispositivo", "responsavel"]
 ALLOWED = {
-    "classe": {"aprovada", "recusada"},
+    "classe": {"aprovada", "recusada", "a_inspecionar", "revisar"},  # revisar = nome antigo de a_inspecionar
     "tipo_embalagem": {"plastico", "papel"},
     "origem_dano": {"controlado", "pre-existente", "sintetico", ""},  # vazio permitido para aprovadas
 }
@@ -184,14 +184,18 @@ def main():
     a = ap.parse_args()
 
     df, errors, warnings = load_and_validate(Path(a.metadata), Path(a.images))
-    for w in warnings:
-        print("AVISO:", w)
     if errors:
         print(f"\n{len(errors)} erro(s) de validação:")
         for e in errors[:50]:
             print(" -", e)
         sys.exit(1)
 
+    pendentes = df["classe"].isin(["a_inspecionar", "revisar"])
+    if pendentes.any():
+        warnings.append(f"{pendentes.sum()} imagem(ns) em a_inspecionar, fora da divisão binária")
+        df = df.loc[~pendentes].copy()
+    for w in warnings:
+        print("AVISO:", w)
     if df["classe"].nunique() != 2:
         raise SystemExit("A divisao supervisionada exige as duas classes.")
     if a.max_per_group:

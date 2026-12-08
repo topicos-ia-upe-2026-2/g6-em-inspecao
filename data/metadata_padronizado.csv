@@ -1,0 +1,182 @@
+arquivo,id_embalagem,tipo_embalagem,classe,tipo_dano,origem_dano,dispositivo,responsavel,sessao,id_fonte,frame_idx,timestamp_s,nitidez,criterio_extracao,revisao
+bolacha_adriao_001.jpg,R01,plastico,recusada,furo,,celular,Vitoria Jamile,,F001,,,27.5,foto,pacote aberto na caixa
+bolacha_adriao_002.jpg,R01,plastico,recusada,furo,,celular,Vitoria Jamile,,F002,,,52.6,foto,pacote aberto na caixa
+bolacha_adriao_003.jpg,R01,plastico,recusada,furo,,celular,Vitoria Jamile,,F003,,,16.8,foto,pacote aberto na caixa
+bolacha_adriao_004.jpg,R01,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F004,,,27.3,foto,dedo aponta a solda inferior (possível solda derretida)
+bolacha_adriao_005.jpg,R01,plastico,recusada,furo,,celular,Vitoria Jamile,,F005,,,100.9,foto,pacote aberto na caixa
+bolacha_adriao_006.jpg,R06,plastico,recusada,furo,,celular,,,F006,,,44.5,foto,furo confirmado por Jamile (07/12/2026)
+bolacha_adriao_007.jpg,R06,plastico,recusada,erro_embalagem,,celular,,,F007,,,27.8,foto,erro ao fechar confirmado por Jamile (07/12/2026)
+bolacha_adriao_008.jpg,F08,plastico,recusada,furo,,celular,Vitoria Jamile,,F008,,,81.0,foto,plástico rompido na ponta
+bolacha_adriao_009.jpg,R09,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F009,,,97.4,foto,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_010.jpg,F10,plastico,a_inspecionar,,,celular,Vitoria Jamile,,F010,,,102.0,foto,sem dano visível na foto
+bolacha_adriao_011.jpg,F11,plastico,a_inspecionar,,,celular,Vitoria Jamile,,F011,,,63.4,foto,sem dano visível na foto
+bolacha_adriao_012.jpg,F12,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F012,,,67.9,foto,solda superior aberta
+bolacha_adriao_013.jpg,F13,plastico,recusada,,,celular,Vitoria Jamile,,F013,,,419.9,foto,marcada como recusa por Jamile (07/12/2026)
+bolacha_adriao_014.jpg,F14,plastico,recusada,,,celular,Vitoria Jamile,,F014,,,190.7,foto,
+bolacha_adriao_015.jpg,F15,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F015,,,97.2,foto,ponta aberta
+bolacha_adriao_016.jpg,R16,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F016,,,26.1,foto,dedos abrindo a ponta selada
+bolacha_adriao_017.jpg,R16,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F017,,,191.3,foto,dedos abrindo a ponta selada
+bolacha_adriao_018.jpg,R18,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F018,,,65.7,foto,boca do saco aberta
+bolacha_adriao_019.jpg,R18,plastico,recusada,erro_embalagem,,celular,Vitoria Jamile,,F019,,,13.3,foto,boca do saco aberta
+bolacha_adriao_020.jpg,R20,plastico,a_inspecionar,,,celular,Vitoria Jamile,,F020,,,1602.3,foto,caixa com várias embalagens
+bolacha_adriao_021.jpg,R20,plastico,a_inspecionar,,,celular,Vitoria Jamile,,F021,,,437.7,foto,caixa com várias embalagens
+bolacha_adriao_022.jpg,R20,plastico,a_inspecionar,,,celular,Vitoria Jamile,,F022,,,667.5,foto,caixa com várias embalagens
+bolacha_adriao_023.jpg,A01,plastico,aprovada,,,celular,,arquivo_2311_manha,F023,,,221.9,foto,
+bolacha_adriao_024.jpg,A01,plastico,aprovada,,,celular,,arquivo_2311_manha,F024,,,211.0,foto,
+bolacha_adriao_025.jpg,A01,plastico,aprovada,,,celular,,arquivo_2311_manha,F025,,,395.1,foto,
+bolacha_adriao_026.jpg,A01,plastico,aprovada,,,celular,,arquivo_2311_manha,F026,,,74.2,foto,
+bolacha_adriao_027.jpg,A01,plastico,aprovada,,,celular,,arquivo_2311_manha,F027,,,24.2,foto,
+bolacha_adriao_028.jpg,A01,plastico,aprovada,,,celular,,arquivo_3011_manha,F028,,,242.8,foto,
+bolacha_adriao_029.jpg,A01,plastico,aprovada,,,celular,,arquivo_3011_manha,F029,,,133.8,foto,
+bolacha_adriao_030.jpg,A01,plastico,aprovada,,,celular,,arquivo_3011_manha,F030,,,380.0,foto,
+bolacha_adriao_031.jpg,A01,plastico,aprovada,,,celular,,arquivo_3011_manha,F031,,,16.0,foto,
+bolacha_adriao_032.jpg,A02,plastico,aprovada,,,celular,,arquivo_3011_manha,F032,,,177.1,foto,
+bolacha_adriao_033.jpg,A03,plastico,aprovada,,,celular,,arquivo_3011_manha,F033,,,213.7,foto,
+bolacha_adriao_034.jpg,A03,plastico,aprovada,,,celular,,arquivo_3011_manha,F034,,,58.6,foto,
+bolacha_adriao_035.jpg,A02,plastico,aprovada,,,celular,,arquivo_3011_manha,F035,,,184.1,foto,
+bolacha_adriao_036.jpg,A02,plastico,aprovada,,,celular,,arquivo_3011_manha,F036,,,197.2,foto,
+bolacha_adriao_037.jpg,A02,plastico,aprovada,,,celular,,arquivo_3011_manha,F037,,,95.4,foto,
+bolacha_adriao_038.jpg,A04,plastico,aprovada,,,celular,,arquivo_3011_tarde,F038,,,607.3,foto,
+bolacha_adriao_039.jpg,A04,plastico,aprovada,,,celular,,arquivo_3011_tarde,F039,,,32.6,foto,
+bolacha_adriao_040.jpg,A05,plastico,aprovada,,,celular,,arquivo_3011_tarde,F040,,,270.8,foto,
+bolacha_adriao_041.jpg,A05,plastico,aprovada,,,celular,,arquivo_3011_tarde,F041,,,154.2,foto,
+bolacha_adriao_042.jpg,A05,plastico,aprovada,,,celular,,arquivo_3011_tarde,F042,,,158.8,foto,
+bolacha_adriao_043.jpg,A05,plastico,aprovada,,,celular,,arquivo_3011_tarde,F043,,,514.1,foto,
+bolacha_adriao_044.jpg,A06,plastico,aprovada,,,celular,,arquivo_3011_tarde,F044,,,371.2,foto,
+bolacha_adriao_045.jpg,A06,plastico,aprovada,,,celular,,arquivo_3011_tarde,F045,,,341.3,foto,
+bolacha_adriao_046.jpg,A06,plastico,a_inspecionar,,,celular,,arquivo_3011_tarde,F046,,,70.2,foto,ponta torcida sem solda visível (possível erro_embalagem)
+bolacha_adriao_047.jpg,N01,plastico,aprovada,,,celular,,sessao_2026-11-30,F047,,,206.0,foto,solda íntegra na máquina
+bolacha_adriao_048.jpg,N02,plastico,recusada,,,celular,,sessao_2026-11-30,F048,,,113.6,foto,marcada como recusa por Jamile (07/12/2026)
+bolacha_adriao_049.jpg,R06,plastico,recusada,furo,,celular,,,V1,0,0.0,19.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+bolacha_adriao_050.jpg,R06,plastico,recusada,furo,,celular,,,V1,60,2.0,9.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+bolacha_adriao_051.jpg,R06,plastico,recusada,furo,,celular,,,V1,119,4.0,21.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+bolacha_adriao_052.jpg,R06,plastico,recusada,furo,,celular,,,V1,179,6.0,18.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+bolacha_adriao_053.jpg,R06,plastico,recusada,furo,,celular,,,V2,0,0.0,56.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+bolacha_adriao_054.jpg,R06,plastico,recusada,furo,,celular,,,V2,60,2.0,27.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+bolacha_adriao_055.jpg,R06,plastico,recusada,furo,,celular,,,V2,119,4.0,36.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+bolacha_adriao_056.jpg,V3,plastico,recusada,erro_embalagem,,celular,,,V3,0,0.0,43.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,mesma caixa e lote de R09
+bolacha_adriao_057.jpg,V3,plastico,recusada,erro_embalagem,,celular,,,V3,60,2.0,48.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,mesma caixa e lote de R09
+bolacha_adriao_058.jpg,V3,plastico,recusada,erro_embalagem,,celular,,,V3,119,4.0,39.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,mesma caixa e lote de R09
+bolacha_adriao_059.jpg,V3,plastico,recusada,erro_embalagem,,celular,,,V3,179,6.0,21.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana,mesma caixa e lote de R09
+bolacha_adriao_060.jpg,R09,plastico,recusada,erro_embalagem,,celular,,,V4,0,0.0,78.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_061.jpg,R09,plastico,recusada,erro_embalagem,,celular,,,V4,60,2.0,192.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_062.jpg,R09,plastico,recusada,erro_embalagem,,celular,,,V4,120,4.0,51.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_063.jpg,R09,plastico,recusada,erro_embalagem,,celular,,,V4,180,6.0,93.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_064.jpg,R09,plastico,recusada,erro_embalagem,,celular,,,V4,239,8.0,217.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_065.jpg,R09,plastico,recusada,erro_embalagem,,celular,,,V4,299,10.0,209.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_066.jpg,R09,plastico,recusada,erro_embalagem,,celular,,,V4,359,12.0,112.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pontas soltas e bolachas fora da embalagem
+bolacha_adriao_067.jpg,V5,plastico,a_inspecionar,,,celular,,,V5,0,0.0,301.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pilha no mercado; embalagem-alvo incerta
+bolacha_adriao_068.jpg,V5,plastico,a_inspecionar,,,celular,,,V5,58,2.0,836.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pilha no mercado; embalagem-alvo incerta
+bolacha_adriao_069.jpg,V5,plastico,a_inspecionar,,,celular,,,V5,115,4.0,695.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pilha no mercado; embalagem-alvo incerta
+bolacha_adriao_070.jpg,V5,plastico,a_inspecionar,,,celular,,,V5,173,6.0,55.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_071.jpg,V5,plastico,a_inspecionar,,,celular,,,V5,230,8.0,81.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pilha no mercado; embalagem-alvo incerta
+bolacha_adriao_072.jpg,V5,plastico,a_inspecionar,,,celular,,,V5,288,10.0,248.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana,pilha no mercado; embalagem-alvo incerta
+bolacha_adriao_073.jpg,V5,plastico,a_inspecionar,,,celular,,,V5,345,12.0,31.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_074.jpg,R16,plastico,recusada,erro_embalagem,,celular,,,V6,0,0.0,71.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,dedos abrindo a ponta selada
+bolacha_adriao_075.jpg,R16,plastico,recusada,erro_embalagem,,celular,,,V6,60,2.0,35.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana,dedos abrindo a ponta selada
+bolacha_adriao_076.jpg,R16,plastico,recusada,erro_embalagem,,celular,,,V6,120,4.0,27.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,dedos abrindo a ponta selada
+bolacha_adriao_077.jpg,R20,plastico,recusada,erro_embalagem,,celular,,,V7,0,0.0,27.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,solda superior sendo aberta
+bolacha_adriao_078.jpg,R20,plastico,recusada,erro_embalagem,,celular,,,V7,57,2.0,45.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,solda superior sendo aberta
+bolacha_adriao_079.jpg,R20,plastico,recusada,erro_embalagem,,celular,,,V7,113,4.0,20.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana,solda superior sendo aberta
+bolacha_adriao_080.jpg,R20,plastico,recusada,erro_embalagem,,celular,,,V7,170,6.0,41.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,solda superior sendo aberta
+bolacha_adriao_081.jpg,R20,plastico,recusada,erro_embalagem,,celular,,,V7,226,8.0,41.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,solda superior sendo aberta
+bolacha_adriao_082.jpg,R20,plastico,recusada,erro_embalagem,,celular,,,V7,283,10.0,35.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,solda superior sendo aberta
+bolacha_adriao_083.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,0,0.0,353.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_084.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,48,2.0,47.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_085.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,95,4.0,67.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_086.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,143,6.0,44.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_087.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,191,8.0,93.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_088.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,238,10.0,131.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_089.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,286,12.0,56.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_090.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,334,14.0,138.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_091.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,381,16.0,93.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_092.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,429,18.0,349.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_093.jpg,A01,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V08,477,20.0,13.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_094.jpg,A01,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V08,524,22.0,28.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_095.jpg,A01,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V08,572,24.0,27.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_096.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,619,26.0,43.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_097.jpg,A01,plastico,aprovada,,,celular,,sessao_2026-12-05,V08,667,28.0,164.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_098.jpg,A05,plastico,aprovada,,,celular,,sessao_2026-12-05,V09,0,0.0,589.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_099.jpg,A05,plastico,aprovada,,,celular,,sessao_2026-12-05,V09,48,2.0,259.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_100.jpg,A05,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V09,95,4.0,25.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_101.jpg,A05,plastico,aprovada,,,celular,,sessao_2026-12-05,V09,143,6.0,449.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_102.jpg,A05,plastico,aprovada,,,celular,,sessao_2026-12-05,V09,190,8.0,104.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_103.jpg,A05,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V09,238,10.0,9.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_104.jpg,A05,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V09,285,12.0,28.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_105.jpg,A05,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V09,333,14.0,16.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_106.jpg,A05,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V09,380,16.0,19.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_107.jpg,A05,plastico,aprovada,,,celular,,sessao_2026-12-05,V09,428,18.0,396.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_108.jpg,A02,plastico,aprovada,,,celular,,sessao_2026-12-05,V10,0,0.0,530.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_109.jpg,A02,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V10,48,2.0,18.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_110.jpg,A02,plastico,aprovada,,,celular,,sessao_2026-12-05,V10,95,4.0,436.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_111.jpg,A02,plastico,aprovada,,,celular,,sessao_2026-12-05,V10,143,6.0,446.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_112.jpg,A02,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V10,190,8.0,41.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_113.jpg,A02,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V10,238,10.0,42.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_114.jpg,A02,plastico,aprovada,,,celular,,sessao_2026-12-05,V10,285,12.0,131.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_115.jpg,A02,plastico,aprovada,,,celular,,sessao_2026-12-05,V10,333,14.0,132.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_116.jpg,A02,plastico,aprovada,,,celular,,sessao_2026-12-05,V10,380,16.0,175.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_117.jpg,A02,plastico,aprovada,,,celular,,sessao_2026-12-05,V10,428,18.0,426.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_118.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,0,0.0,920.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_119.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,48,2.0,340.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_120.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,95,4.0,51.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_121.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,143,6.0,139.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_122.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,190,8.0,36.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_123.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,238,10.0,41.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_124.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,285,12.0,265.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_125.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,333,14.0,69.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_126.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,381,16.0,46.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_127.jpg,A04,plastico,a_inspecionar,,,celular,,sessao_2026-12-05,V11,428,18.0,29.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_128.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,476,20.0,179.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_129.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,523,22.0,51.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_130.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,571,24.0,139.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_131.jpg,A04,plastico,aprovada,,,celular,,sessao_2026-12-05,V11,618,26.0,111.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_132.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,0,0.0,86.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_133.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,481,2.0,41.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_134.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,961,4.0,76.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_135.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,1442,6.0,71.6,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_136.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,1923,8.0,69.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_137.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,2404,10.0,117.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_138.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,2884,12.0,150.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_139.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,3365,14.0,325.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_140.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,3846,16.0,43.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_141.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,4326,18.0,93.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_142.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,4807,20.0,140.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_143.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,5288,22.0,94.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_144.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,5769,24.0,96.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_145.jpg,R21,plastico,recusada,furo,,celular,,sessao_2026-12-07,V12,6249,26.0,65.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo visível no quadro (Jamile 07/12/2026)
+bolacha_adriao_146.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,6730,28.0,101.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_147.jpg,R21,plastico,recusada,furo,,celular,,sessao_2026-12-07,V12,7211,30.0,68.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo visível no quadro (Jamile 07/12/2026)
+bolacha_adriao_148.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,7691,32.0,18.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_149.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,8172,34.0,14.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_150.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,8653,36.0,20.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_151.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,9134,38.0,68.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_152.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V12,9614,40.0,32.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_153.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,0,0.0,31.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_154.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,481,2.0,29.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_155.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,961,4.0,30.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_156.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,1442,6.0,18.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_157.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,1923,8.0,106.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_158.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,2404,10.0,4.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_159.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,2884,12.0,2.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_160.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,3365,14.0,13.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_161.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,3846,16.0,14.2,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_162.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,4326,18.0,73.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_163.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,4807,20.0,122.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_164.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,5288,22.0,244.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_165.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,5769,24.0,333.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_166.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,6249,26.0,157.7,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_167.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,6730,28.0,74.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_168.jpg,R21,plastico,a_inspecionar,,,celular,,sessao_2026-12-07,V13,7211,30.0,14.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_169.jpg,A07,plastico,a_inspecionar,,,celular,,sessao_2026-12-07_mercado,V14,0,0.0,58.1,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_170.jpg,A07,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V14,60,2.0,142.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_171.jpg,A07,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V14,120,4.0,524.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_172.jpg,A07,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V14,180,6.0,369.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_173.jpg,A07,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V14,239,8.0,159.0,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_174.jpg,A07,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V14,299,10.0,407.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_175.jpg,A07,plastico,a_inspecionar,,,celular,,sessao_2026-12-07_mercado,V14,359,12.0,55.8,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,
+bolacha_adriao_176.jpg,A08,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V15,0,0.0,137.5,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_177.jpg,A08,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V15,60,2.0,93.4,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_178.jpg,A08,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V15,120,4.0,351.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_179.jpg,A08,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V15,179,6.0,170.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_180.jpg,A08,plastico,aprovada,,,celular,,sessao_2026-12-07_mercado,V15,239,8.0,48.9,1 quadro a cada 2.0s;nitidez>=0.4xmediana,
+bolacha_adriao_181.jpg,A08,plastico,a_inspecionar,,,celular,,sessao_2026-12-07_mercado,V15,299,10.0,20.3,1 quadro a cada 2.0s;nitidez>=0.4xmediana;abaixo_da_nitidez,

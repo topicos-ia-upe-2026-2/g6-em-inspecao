@@ -1,0 +1,14 @@
+{
+  "limiar": 0.4223281443119049,
+  "tamanho": 224,
+  "margem_revisar": 0.1,
+  "modo": "finetune",
+  "epocas": 10,
+  "seed": 42,
+  "base": "propria",
+  "faixa_inspecionar": [
+    0.3365,
+    0.4223
+  ],
+  "faixa_criterio": "no máximo 0 recusadas com APROVADA automática nas previsões fora da dobra"
+}

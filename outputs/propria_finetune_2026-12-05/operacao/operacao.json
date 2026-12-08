@@ -1,0 +1,27 @@
+{
+  "fonte": "previsões fora da dobra (validação cruzada), n=197",
+  "prevalencia": 0.05,
+  "pacotes_dia": 3500,
+  "limiar_atual": {
+    "limiar": 0.4223,
+    "recall": 0.9613,
+    "especificidade": 0.8571,
+    "taxa_sinalizacao": 0.1838,
+    "pacotes_sinalizados_dia": 643,
+    "defeitos_nao_detectados_dia": 6.8
+  },
+  "limiar_0.5": {
+    "limiar": 0.5,
+    "recall": 0.9419,
+    "especificidade": 0.9048,
+    "taxa_sinalizacao": 0.1376,
+    "pacotes_sinalizados_dia": 482,
+    "defeitos_nao_detectados_dia": 10.2
+  },
+  "faixa_revisar": {
+    "margem": 0.1,
+    "fracao_imagens_recusadas": 0.0645,
+    "fracao_imagens_aprovadas": 0.1429,
+    "pacotes_revisar_dia": 486
+  }
+}

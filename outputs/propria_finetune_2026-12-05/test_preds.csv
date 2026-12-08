@@ -1,0 +1,52 @@
+arquivo,id_embalagem,classe,split,tipo_embalagem,tipo_dano,origem_dano,dispositivo,responsavel,sessao,id_fonte,y,prob,prob_hist,prob_majoritaria
+bolacha_adriao_009.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,F09,1,0.9809227585792542,0.02251159794377716,1.0
+bolacha_adriao_085.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9922620058059692,0.21959508541030268,1.0
+bolacha_adriao_086.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9696887731552124,0.43334565978670475,1.0
+bolacha_adriao_087.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9405248761177063,0.2843374545728961,1.0
+bolacha_adriao_088.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9632803797721863,0.785739412901363,1.0
+bolacha_adriao_089.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9616564512252808,0.8027475104331755,1.0
+bolacha_adriao_090.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.959103524684906,0.10246881318781145,1.0
+bolacha_adriao_091.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9768511056900024,0.1514663552645473,1.0
+bolacha_adriao_092.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9701674580574036,0.15907796655593978,1.0
+bolacha_adriao_093.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9676918387413025,0.15191557404317954,1.0
+bolacha_adriao_094.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9848543405532837,0.4617520511644747,1.0
+bolacha_adriao_095.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9851655960083008,0.5526207019785768,1.0
+bolacha_adriao_096.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9237006902694702,0.8501324251552768,1.0
+bolacha_adriao_097.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9524874091148376,0.7483036748164553,1.0
+bolacha_adriao_098.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9877272844314575,0.955245614639967,1.0
+bolacha_adriao_099.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9763535261154175,0.9678912620699741,1.0
+bolacha_adriao_100.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9847283363342285,0.715656472595511,1.0
+bolacha_adriao_101.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9900110363960266,0.6722303677495572,1.0
+bolacha_adriao_102.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9824556112289429,0.8813942605385447,1.0
+bolacha_adriao_103.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9769855737686157,0.8569233063506622,1.0
+bolacha_adriao_104.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9843573570251465,0.8758788169966932,1.0
+bolacha_adriao_105.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9811117053031921,0.6349411781478939,1.0
+bolacha_adriao_106.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9929434657096863,0.9592362665174872,1.0
+bolacha_adriao_107.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9922860860824585,0.7742442613505335,1.0
+bolacha_adriao_108.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9886852502822876,0.8657537580740693,1.0
+bolacha_adriao_109.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9914700388908386,0.9518252680324213,1.0
+bolacha_adriao_110.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9972278475761414,0.981511641851336,1.0
+bolacha_adriao_111.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9961417317390442,0.9316627798961837,1.0
+bolacha_adriao_112.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.992879331111908,0.9558402614048763,1.0
+bolacha_adriao_113.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9921742677688599,0.9507614823394208,1.0
+bolacha_adriao_114.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9906129837036133,0.7221398548264074,1.0
+bolacha_adriao_115.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9934739470481873,0.2798762581915902,1.0
+bolacha_adriao_116.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9586458206176758,0.23373306626532903,1.0
+bolacha_adriao_117.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9529929757118225,0.2305451304280549,1.0
+bolacha_adriao_118.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9679222106933594,0.21048146985029262,1.0
+bolacha_adriao_119.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9699260592460632,0.19823316958330975,1.0
+bolacha_adriao_120.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.99261873960495,0.19692501068311996,1.0
+bolacha_adriao_121.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9697672724723816,0.6584846638475889,1.0
+bolacha_adriao_122.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9723913073539734,0.6965213101600453,1.0
+bolacha_adriao_123.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9842901825904846,0.6627146160572938,1.0
+bolacha_adriao_124.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9730038642883301,0.721297291442652,1.0
+bolacha_adriao_125.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9823099970817566,0.49406347844687454,1.0
+bolacha_adriao_126.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9968198537826538,0.7452352084391419,1.0
+bolacha_adriao_127.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9870993494987488,0.6871070530648075,1.0
+bolacha_adriao_128.jpg,R09,recusada,test,plastico,,,celular,Vitoria Jamile,,V4,1,0.9905861020088196,0.6956906328878095,1.0
+integras/PHOTO-2026-11-30-15-33-07.jpg,A06,aprovada,test,plastico,,,celular (modelo desconhecido),,arquivo_3011_tarde,F44,0,0.01635558530688286,0.04137560941786917,1.0
+integras/PHOTO-2026-11-30-15-33-16.jpg,A06,aprovada,test,plastico,,,celular (modelo desconhecido),,arquivo_3011_tarde,F45,0,0.033614568412303925,0.016954924522334037,1.0
+integras/PHOTO-2026-11-30-15-33-29.jpg,A06,aprovada,test,plastico,,,celular (modelo desconhecido),,arquivo_3011_tarde,F46,0,0.24128873646259308,0.16881190718568975,1.0
+integras/sessao_2026-12-05/S1205_46_00.jpeg,A06,aprovada,test,plastico,,,celular,,sessao_2026-12-05,S1205_46_00,0,0.015333358198404312,0.05006157707802245,1.0
+integras/sessao_2026-12-05/S1205_46_04.jpeg,A06,aprovada,test,plastico,,,celular,,sessao_2026-12-05,S1205_46_04,0,0.03613678738474846,0.01807040919064179,1.0
+integras/sessao_2026-12-05/S1205_47_04.jpeg,A06,aprovada,test,plastico,,,celular,,sessao_2026-12-05,S1205_47_04,0,0.2148619145154953,0.16427110572696862,1.0

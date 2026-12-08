@@ -1,0 +1,29 @@
+alvo,classe,tipo_dano,motivo
+R06,recusada,furo,furo na embalagem; (confirmado por Jamile em 07/12/2026)
+R09,recusada,erro_embalagem,pontas soltas e bolachas fora da embalagem
+V3,recusada,erro_embalagem,mesma caixa e lote de R09
+R16,recusada,erro_embalagem,dedos abrindo a ponta selada
+R18,recusada,erro_embalagem,boca do saco aberta
+R20,recusada,erro_embalagem,solda superior sendo aberta
+F12,recusada,erro_embalagem,solda superior aberta
+F15,recusada,erro_embalagem,ponta aberta
+R01,recusada,furo,pacote aberto na caixa
+F08,recusada,furo,plástico rompido na ponta
+bolacha_adriao_004.jpg,recusada,erro_embalagem,dedo aponta a solda inferior (possível solda derretida)
+F10,a_inspecionar,,sem dano visível na foto
+F11,a_inspecionar,,sem dano visível na foto
+F13,a_inspecionar,,várias embalagens; dano não localizado
+V5,a_inspecionar,,pilha no mercado; embalagem-alvo incerta
+bolacha_adriao_020.jpg,a_inspecionar,,caixa com várias embalagens
+bolacha_adriao_021.jpg,a_inspecionar,,caixa com várias embalagens
+bolacha_adriao_022.jpg,a_inspecionar,,caixa com várias embalagens
+bolacha_adriao_046.jpg,a_inspecionar,,ponta torcida sem solda visível (possível erro_embalagem)
+N01,aprovada,,solda íntegra na máquina
+N02,aprovada,,pilha sem dano visível
+bolacha_adriao_006.jpg,recusada,furo,furo confirmado por Jamile (07/12/2026)
+bolacha_adriao_007.jpg,recusada,erro_embalagem,erro ao fechar confirmado por Jamile (07/12/2026)
+R21,a_inspecionar,,furo não aparece no quadro (Jamile 07/12/2026)
+bolacha_adriao_145.jpg,recusada,furo,furo visível no quadro (Jamile 07/12/2026)
+bolacha_adriao_147.jpg,recusada,furo,furo visível no quadro (Jamile 07/12/2026)
+bolacha_adriao_048.jpg,recusada,,marcada como recusa por Jamile (07/12/2026)
+bolacha_adriao_013.jpg,recusada,,marcada como recusa por Jamile (07/12/2026)
