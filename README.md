@@ -9,7 +9,7 @@ Projeto de Tópicos Avançados em IA, 2026.2, Prof. Marcondes Ricarte. Autores: 
 | E1 · Definição do projeto | 17/11/2026 | Em revisão |
 | E2 · Dados e primeira adaptação | 22/11/2026 | Integrada ao `main` (PR #1) |
 | E3 · Aplicação e resultados | 29/11/2026 | Integrada ao `main` (PR #4) |
-| E4 · Apresentação e entrega final | 07/12/2026 | Em preparação |
+| E4 · Apresentação e entrega final | 07/12/2026 | Entregue |
 
 O planejamento completo da E1 a E3 (escopo, coleta, hiperparâmetros, riscos) está em [`docs/projeto_detalhado.md`](docs/projeto_detalhado.md).
 
