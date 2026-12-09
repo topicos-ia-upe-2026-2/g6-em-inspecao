@@ -45,7 +45,7 @@ def main():
         for c in ["classe", "tipo_dano", "origem_dano", "responsavel", "sessao", "observacao"]:
             g[c] = ""
         g[FONTES_COLS].to_csv(a.fontes, index=False, encoding="utf-8-sig")
-        print(f"{len(g)} fontes gravadas em {a.fontes}. Preencha ao menos 'classe' (aprovada|recusada).")
+        print(f"{len(g)} fontes gravadas em {a.fontes}. Preencha ao menos 'classe' (aprovada|recusada|revisar).")
         return
 
     f = pd.read_csv(a.fontes, encoding="utf-8-sig", dtype=str, keep_default_na=False)
@@ -57,9 +57,9 @@ def main():
     if f["id_embalagem"].duplicated().any() or set(f["id_embalagem"]) != set(orig["id_embalagem"]):
         ap.error("A planilha deve conter exatamente uma linha por fonte original.")
     f["classe"] = f["classe"].str.strip().str.lower()
-    pend = f[~f["classe"].isin(["aprovada", "recusada"])]
+    pend = f[~f["classe"].isin(["aprovada", "recusada", "a_inspecionar", "revisar"])]
     if len(pend):
-        print("Fontes sem classe válida (aprovada|recusada):", ", ".join(pend["id_embalagem"]))
+        print("Fontes sem classe válida (aprovada|recusada|revisar):", ", ".join(pend["id_embalagem"]))
         sys.exit(1)
     rec = f[f["classe"] == "recusada"]
     if rec.empty or (f["classe"] == "aprovada").sum() == 0:
@@ -72,7 +72,7 @@ def main():
     if "grupo_embalagem" not in f:
         f["grupo_embalagem"] = f["id_embalagem"]
     if "dispositivo" not in f:
-        f["dispositivo"] = "celular (WhatsApp)"
+        f["dispositivo"] = "celular"
     fields = ["id_embalagem", "grupo_embalagem", "tipo_embalagem", "classe", "tipo_dano",
               "origem_dano", "responsavel", "sessao", "dispositivo"]
     m = orig.merge(f[fields], on="id_embalagem", how="left", validate="many_to_one")

@@ -1,0 +1,28 @@
+{
+  "metodo": "Streamlit AppTest com fotos injetadas",
+  "entradas": [
+    "Câmera",
+    "Arquivo"
+  ],
+  "saidas": [
+    "APROVADA",
+    "RECUSADA"
+  ],
+  "mediana_inferencia_s": 0.05450000000000001,
+  "exemplos": [
+    {
+      "entrada": "Câmera",
+      "arquivo": "integras/PHOTO-2026-11-30-15-33-29.jpg",
+      "classe_real": "aprovada",
+      "prob_recusada": 0.2413,
+      "decisao": "APROVADA"
+    },
+    {
+      "entrada": "Arquivo",
+      "arquivo": "bolacha_adriao_110.jpg",
+      "classe_real": "recusada",
+      "prob_recusada": 0.9972,
+      "decisao": "RECUSADA"
+    }
+  ]
+}

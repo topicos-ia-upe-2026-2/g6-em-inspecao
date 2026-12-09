@@ -14,7 +14,7 @@ Este documento preserva o estado da E2 na data da entrega. A conferência dos r�
 | Imagens recebidas | 200: 22 fotos originais e 178 quadros extraídos de 7 vídeos |
 | Imagens rotuladas (aprovada / recusada) | 0 / 0. As 29 fontes estão como `duvidosa` em `data/fontes.csv` |
 | Embalagens/fontes distintas | 29 (cada vídeo e cada foto é um `id_embalagem`, para evitar vazamento entre quadros quase idênticos) |
-| Dispositivos e resolução | Celular; arquivos recebidos via WhatsApp, resoluções variadas (de 474×850 a 1200×1600) |
+| Dispositivos e resolução | Celular; arquivos recebidos por aplicativo de mensagens, resoluções variadas (de 474×850 a 1200×1600) |
 | Local do conjunto completo (link externo) | PREENCHER (link) |
 | `data/metadata.csv` validado por `src/prepare_data.py` | Não gerado ainda: depende da rotulagem |
 

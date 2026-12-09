@@ -10,3 +10,5 @@ pillow>=10.2
 # pillow-heif>=0.16
 # Interface (E3)
 streamlit>=1.35,<2
+# Opcional: extrair quadros de vídeo (src/extract_frames.py)
+# opencv-python-headless>=4.8

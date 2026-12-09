@@ -1,0 +1,48 @@
+arquivo,id_embalagem,tipo_embalagem,classe,tipo_dano,origem_dano,dispositivo,responsavel,sessao,id_fonte,largura,altura,split,y,prob,fold
+integras/PHOTO-2026-11-23-08-24-36.jpg,A01,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_2311_manha,F23,900,1600,val,0,0.43815258145332336,1
+integras/PHOTO-2026-11-23-08-25-22.jpg,A01,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_2311_manha,F26,900,1600,val,0,0.5653208494186401,1
+integras/PHOTO-2026-11-30-11-50-05.jpg,A01,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F28,900,1600,val,0,0.4286247789859772,1
+integras/PHOTO-2026-11-30-11-50-43.jpg,A01,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F31,900,1600,val,0,0.573667585849762,1
+bolacha_adriao_008.jpg,F08,plastico,recusada,,,celular,Vitoria Jamile,,F08,900,1600,train,1,0.6604714393615723,1
+bolacha_adriao_014.jpg,F14,plastico,recusada,,,celular,Vitoria Jamile,,F14,1200,1600,train,1,0.48478832840919495,1
+bolacha_adriao_001.jpg,R01,plastico,recusada,,,celular,Vitoria Jamile,,F01,720,1280,train,1,0.3905615210533142,1
+bolacha_adriao_002.jpg,R01,plastico,recusada,,,celular,Vitoria Jamile,,F02,720,1280,train,1,0.36984744668006897,1
+bolacha_adriao_004.jpg,R01,plastico,recusada,,,celular,Vitoria Jamile,,F04,720,1280,train,1,0.4474363923072815,1
+bolacha_adriao_005.jpg,R01,plastico,recusada,,,celular,Vitoria Jamile,,F05,720,1280,train,1,0.4343775510787964,1
+integras/PHOTO-2026-11-30-11-51-15.jpg,A02,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F32,900,1600,train,0,0.5161870718002319,2
+integras/PHOTO-2026-11-30-11-54-20.jpg,A02,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F35,900,1600,train,0,0.5087150931358337,2
+integras/PHOTO-2026-11-30-11-54-35.jpg,A02,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F36,900,1600,train,0,0.5044580698013306,2
+integras/PHOTO-2026-11-30-11-54-50.jpg,A02,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F37,900,1600,train,0,0.47855228185653687,2
+bolacha_adriao_010.jpg,F10,plastico,recusada,,,celular,Vitoria Jamile,,F10,900,1600,train,1,0.40256601572036743,2
+bolacha_adriao_013.jpg,F13,plastico,recusada,,,celular,Vitoria Jamile,,F13,720,1280,train,1,0.486889511346817,2
+bolacha_adriao_129.jpg,V5,plastico,recusada,,,celular,Vitoria Jamile,,V5,474,850,val,1,0.5546623468399048,2
+bolacha_adriao_137.jpg,V5,plastico,recusada,,,celular,Vitoria Jamile,,V5,474,850,val,1,0.550494372844696,2
+bolacha_adriao_144.jpg,V5,plastico,recusada,,,celular,Vitoria Jamile,,V5,474,850,val,1,0.5431142449378967,2
+bolacha_adriao_152.jpg,V5,plastico,recusada,,,celular,Vitoria Jamile,,V5,474,850,val,1,0.5432524681091309,2
+integras/PHOTO-2026-11-30-11-51-40.jpg,A03,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F33,900,1600,train,0,0.4907841086387634,3
+integras/PHOTO-2026-11-30-11-51-55.jpg,A03,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_manha,F34,900,1600,train,0,0.6124014854431152,3
+bolacha_adriao_006.jpg,R06,plastico,recusada,,,celular,,,F06,1200,1600,train,1,0.6173593401908875,3
+bolacha_adriao_035.jpg,R06,plastico,recusada,,,celular,Vitoria Jamile,,V1,480,848,train,1,0.5943589210510254,3
+bolacha_adriao_048.jpg,R06,plastico,recusada,,,celular,Vitoria Jamile,,V2,480,848,train,1,0.6006656885147095,3
+bolacha_adriao_062.jpg,R06,plastico,recusada,,,celular,Vitoria Jamile,,V2,480,848,train,1,0.5641913414001465,3
+bolacha_adriao_009.jpg,R09,plastico,recusada,,,celular,Vitoria Jamile,,F09,900,1600,train,1,0.3984253406524658,3
+bolacha_adriao_099.jpg,R09,plastico,recusada,,,celular,Vitoria Jamile,,V4,480,848,train,1,0.5351318717002869,3
+bolacha_adriao_113.jpg,R09,plastico,recusada,,,celular,Vitoria Jamile,,V4,480,848,train,1,0.5068482756614685,3
+bolacha_adriao_128.jpg,R09,plastico,recusada,,,celular,Vitoria Jamile,,V4,480,848,train,1,0.5505165457725525,3
+integras/PHOTO-2026-11-30-15-33-07.jpg,A06,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F44,900,1600,train,0,0.44970637559890747,4
+integras/PHOTO-2026-11-30-15-33-16.jpg,A06,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F45,900,1600,train,0,0.5438425540924072,4
+integras/PHOTO-2026-11-30-15-33-29.jpg,A06,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F46,900,1600,train,0,0.5672798156738281,4
+bolacha_adriao_011.jpg,F11,plastico,recusada,,,celular,Vitoria Jamile,,F11,900,1600,val,1,0.46103113889694214,4
+bolacha_adriao_012.jpg,F12,plastico,recusada,,,celular,Vitoria Jamile,,F12,702,1600,train,1,0.47085386514663696,4
+bolacha_adriao_063.jpg,V3,plastico,recusada,,,celular,Vitoria Jamile,,V3,474,850,train,1,0.6276106834411621,4
+bolacha_adriao_070.jpg,V3,plastico,recusada,,,celular,Vitoria Jamile,,V3,474,850,train,1,0.5457635521888733,4
+bolacha_adriao_077.jpg,V3,plastico,recusada,,,celular,Vitoria Jamile,,V3,474,850,train,1,0.5957465171813965,4
+bolacha_adriao_084.jpg,V3,plastico,recusada,,,celular,Vitoria Jamile,,V3,474,850,train,1,0.5420806407928467,4
+integras/PHOTO-2026-11-30-15-01-43.jpg,A04,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F38,900,1600,train,0,0.45908427238464355,5
+integras/PHOTO-2026-11-30-15-01-54.jpg,A04,plastico,aprovada,,,celular (modelo desconhecido),,arquivo_3011_tarde,F39,900,1600,train,0,0.45939669013023376,5
+bolacha_adriao_018.jpg,R18,plastico,recusada,,,celular,Vitoria Jamile,,F18,899,1599,train,1,0.5108980536460876,5
+bolacha_adriao_019.jpg,R18,plastico,recusada,,,celular,Vitoria Jamile,,F19,899,1599,train,1,0.4560878872871399,5
+bolacha_adriao_020.jpg,R20,plastico,recusada,,,celular,Vitoria Jamile,,F20,1024,576,train,1,0.41246458888053894,5
+bolacha_adriao_179.jpg,R20,plastico,recusada,,,celular,Vitoria Jamile,,V7,474,850,train,1,0.6365587115287781,5
+bolacha_adriao_189.jpg,R20,plastico,recusada,,,celular,Vitoria Jamile,,V7,474,850,train,1,0.5351903438568115,5
+bolacha_adriao_200.jpg,R20,plastico,recusada,,,celular,Vitoria Jamile,,V7,474,850,train,1,0.5832735300064087,5

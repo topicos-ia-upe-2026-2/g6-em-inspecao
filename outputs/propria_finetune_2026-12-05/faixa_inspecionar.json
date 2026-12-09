@@ -1,0 +1,42 @@
+{
+  "regra": "p < inferior: APROVADA; p >= superior: RECUSADA; entre os dois: A INSPECIONAR",
+  "inferior": 0.3365,
+  "superior": 0.4223,
+  "criterio": "no máximo 0 recusadas com APROVADA automática nas previsões fora da dobra",
+  "validacao_cruzada": {
+    "n": 197,
+    "matriz": {
+      "aprovada": {
+        "APROVADA": 33,
+        "A INSPECIONAR": 3,
+        "RECUSADA": 6
+      },
+      "recusada": {
+        "APROVADA": 0,
+        "A INSPECIONAR": 6,
+        "RECUSADA": 149
+      }
+    },
+    "recusadas_aprovadas_automaticamente": 0,
+    "taxa_encaminhamento_inspecao": 0.0457,
+    "acuracia_decisoes_automaticas": 0.9681
+  },
+  "teste_reservado": {
+    "n": 51,
+    "matriz": {
+      "aprovada": {
+        "APROVADA": 6,
+        "A INSPECIONAR": 0,
+        "RECUSADA": 0
+      },
+      "recusada": {
+        "APROVADA": 0,
+        "A INSPECIONAR": 0,
+        "RECUSADA": 45
+      }
+    },
+    "recusadas_aprovadas_automaticamente": 0,
+    "taxa_encaminhamento_inspecao": 0.0,
+    "acuracia_decisoes_automaticas": 1.0
+  }
+}

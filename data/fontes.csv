@@ -1,26 +1,26 @@
 id_embalagem,origem,n_imagens,tipo_embalagem,classe,tipo_dano,origem_dano,responsavel,sessao,grupo_embalagem,observacao,dispositivo
-F01,foto,1,plastico,recusada,,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F02,foto,1,plastico,recusada,,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F03,foto,1,plastico,recusada,,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F04,foto,1,plastico,recusada,,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F05,foto,1,plastico,recusada,,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F06,foto,1,plastico,recusada,,,,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F07,foto,1,plastico,recusada,,,,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F08,foto,1,plastico,recusada,,,Vitoria Jamile,,F08,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F09,foto,1,plastico,recusada,,,Vitoria Jamile,,R09,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F10,foto,1,plastico,recusada,,,Vitoria Jamile,,F10,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F11,foto,1,plastico,recusada,,,Vitoria Jamile,,F11,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F12,foto,1,plastico,recusada,,,Vitoria Jamile,,F12,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F13,foto,1,plastico,recusada,,,Vitoria Jamile,,F13,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F14,foto,1,plastico,recusada,,,Vitoria Jamile,,F14,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F15,foto,1,plastico,recusada,,,Vitoria Jamile,,F15,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F16,foto,1,plastico,recusada,,,Vitoria Jamile,,R16,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F17,foto,1,plastico,recusada,,,Vitoria Jamile,,R16,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F18,foto,1,plastico,recusada,,,Vitoria Jamile,,R18,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F19,foto,1,plastico,recusada,,,Vitoria Jamile,,R18,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F20,foto,1,plastico,recusada,,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F21,foto,1,plastico,recusada,,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-F22,foto,1,plastico,recusada,,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
+F01,foto,1,plastico,recusada,furo,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F02,foto,1,plastico,recusada,furo,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F03,foto,1,plastico,recusada,furo,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F04,foto,1,plastico,recusada,furo,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F05,foto,1,plastico,recusada,furo,,Vitoria Jamile,,R01,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F06,foto,1,plastico,recusada,furo,,,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F07,foto,1,plastico,recusada,erro_embalagem,,,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F08,foto,1,plastico,recusada,furo,,Vitoria Jamile,,F08,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F09,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R09,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F10,foto,1,plastico,recusada,,,Vitoria Jamile,,F10,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F11,foto,1,plastico,recusada,,,Vitoria Jamile,,F11,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F12,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,F12,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F13,foto,1,plastico,recusada,,,Vitoria Jamile,,F13,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F14,foto,1,plastico,recusada,,,Vitoria Jamile,,F14,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F15,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,F15,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F16,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R16,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F17,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R16,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F18,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R18,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F19,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R18,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F20,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F21,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular
+F22,foto,1,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular
 F23,foto,1,plastico,aprovada,,,,arquivo_2311_manha,A01,Classe indicada pelo grupo; agrupamento visual provisório,celular (modelo desconhecido)
 F24,foto,1,plastico,aprovada,,,,arquivo_2311_manha,A01,Classe indicada pelo grupo; agrupamento visual provisório,celular (modelo desconhecido)
 F25,foto,1,plastico,aprovada,,,,arquivo_2311_manha,A01,Classe indicada pelo grupo; agrupamento visual provisório,celular (modelo desconhecido)
@@ -45,10 +45,42 @@ F43,foto,1,plastico,aprovada,,,,arquivo_3011_tarde,A05,Classe indicada pelo grup
 F44,foto,1,plastico,aprovada,,,,arquivo_3011_tarde,A06,Classe indicada pelo grupo; agrupamento visual provisório,celular (modelo desconhecido)
 F45,foto,1,plastico,aprovada,,,,arquivo_3011_tarde,A06,Classe indicada pelo grupo; agrupamento visual provisório,celular (modelo desconhecido)
 F46,foto,1,plastico,aprovada,,,,arquivo_3011_tarde,A06,Classe indicada pelo grupo; agrupamento visual provisório,celular (modelo desconhecido)
-V1,video,22,plastico,recusada,,,Vitoria Jamile,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-V2,video,18,plastico,recusada,,,Vitoria Jamile,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-V3,video,22,plastico,recusada,,,Vitoria Jamile,,V3,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-V4,video,44,plastico,recusada,,,Vitoria Jamile,,R09,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-V5,video,24,plastico,recusada,,,Vitoria Jamile,,V5,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-V6,video,18,plastico,recusada,,,Vitoria Jamile,,R16,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
-V7,video,30,plastico,recusada,,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular (WhatsApp)
+V1,video,22,plastico,recusada,furo,,Vitoria Jamile,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular
+V2,video,18,plastico,recusada,furo,,Vitoria Jamile,,R06,Classe indicada pelo grupo; agrupamento visual provisório,celular
+V3,video,22,plastico,recusada,erro_embalagem,,Vitoria Jamile,,V3,Classe indicada pelo grupo; agrupamento visual provisório,celular
+V4,video,44,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R09,Classe indicada pelo grupo; agrupamento visual provisório,celular
+V5,video,24,plastico,recusada,,,Vitoria Jamile,,V5,Classe indicada pelo grupo; agrupamento visual provisório,celular
+V6,video,18,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R16,Classe indicada pelo grupo; agrupamento visual provisório,celular
+V7,video,30,plastico,recusada,erro_embalagem,,Vitoria Jamile,,R20,Classe indicada pelo grupo; agrupamento visual provisório,celular
+S1205_46_00,foto_2026-12-05_02-08-46.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A06,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_46_01,foto_2026-12-05_02-08-46_1.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A02,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_46_02,foto_2026-12-05_02-08-46_2.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_46_03,foto_2026-12-05_02-08-46_3.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_46_04,foto_2026-12-05_02-08-46_4.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A06,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_46_05,foto_2026-12-05_02-08-46_5.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A04,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_47_00,foto_2026-12-05_02-08-47.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A02,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_47_02,foto_2026-12-05_02-08-47_2.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_47_03,foto_2026-12-05_02-08-47_3.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A05,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_47_04,foto_2026-12-05_02-08-47_4.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A06,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_47_05,foto_2026-12-05_02-08-47_5.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A02,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_47_06,foto_2026-12-05_02-08-47_6.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A05,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_47_07,foto_2026-12-05_02-08-47_7.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_48_00,foto_2026-12-05_02-08-48.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A03,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_48_02,foto_2026-12-05_02-08-48_2.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A02,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_48_03,foto_2026-12-05_02-08-48_3.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_48_04,foto_2026-12-05_02-08-48_4.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A05,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_48_05,foto_2026-12-05_02-08-48_5.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_48_06,foto_2026-12-05_02-08-48_6.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_48_07,foto_2026-12-05_02-08-48_7.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_49_00,foto_2026-12-05_02-08-49.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A03,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_49_01,foto_2026-12-05_02-08-49_1.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A04,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_49_02,foto_2026-12-05_02-08-49_2.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A05,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_49_04,foto_2026-12-05_02-08-49_4.jpeg,1,plastico,aprovada,,,,sessao_2026-12-05,A01,Aprovada pelo solicitante. Agrupamento provisório por produto.,celular
+S1205_V49,video_2026-12-05_02-08-49.mp4,13,plastico,aprovada,,,,sessao_2026-12-05,A01,"Aprovada por ser da mesma sessão das fotos íntegras de 05/12; confirmar com o solicitante. Quadros a cada 2 s, borrados removidos.",celular
+S1205_V49_1,video_2026-12-05_02-08-49_1.mp4,6,plastico,aprovada,,,,sessao_2026-12-05,A05,"Aprovada por ser da mesma sessão das fotos íntegras de 05/12; confirmar com o solicitante. Quadros a cada 2 s, borrados removidos.",celular
+S1205_V53,video_2026-12-05_02-08-53.mp4,7,plastico,aprovada,,,,sessao_2026-12-05,A02,"Aprovada por ser da mesma sessão das fotos íntegras de 05/12; confirmar com o solicitante. Quadros a cada 2 s, borrados removidos.",celular
+S1205_V54,video_2026-12-05_02-08-54.mp4,12,plastico,aprovada,,,,sessao_2026-12-05,A04,"Aprovada por ser da mesma sessão das fotos íntegras de 05/12; confirmar com o solicitante. Quadros a cada 2 s, borrados removidos.",celular
+S1207_V1500,video_2026-12-07_15-00-42.mp4,18,plastico,recusada,furo,,,sessao_2026-12-07,R21,"Rasgada segundo a solicitante (07/12); tipo registrado como furo. Quadros a cada 2 s, borrados removidos.",celular
+S1207_V1502,video_2026-12-07_15-02-52.mp4,14,plastico,recusada,furo,,,sessao_2026-12-07,R21,"Rasgada segundo a solicitante (07/12); tipo registrado como furo. Quadros a cada 2 s, borrados removidos.",celular
+S1207_V1659,video_2026-12-07_16-59-59.mp4,5,plastico,aprovada,,,,sessao_2026-12-07,A07,"Aprovada segundo a solicitante (07/12). Quadros a cada 2 s, borrados removidos.",celular
+S1207_V1700,video_2026-12-07_17-00-02.mp4,4,plastico,aprovada,,,,sessao_2026-12-07,A08,"Aprovada segundo a solicitante (07/12). Quadros a cada 2 s, borrados removidos.",celular
